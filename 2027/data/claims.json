@@ -1,46 +1,482 @@
 [
-{"g":"Regulation","c":"EU AI Act high-risk obligations apply from 2 Dec 2027 (standalone, Annex III) and 2 Aug 2028 (embedded in regulated products)","s":"confirmed","n":"Now adopted law: Regulation (EU) 2026/1744, in the Official Journal 24 Jul 2026, in force 27 Jul 2026. The original page treated this as provisional.","u":"https://www.consilium.europa.eu/en/policies/artificial-intelligence/timeline-artificial-intelligence/","k":"official"},
-{"g":"Regulation","c":"The AI Act forces legal and financial agents to keep an evidence trail","s":"corrected","n":"Only partly. The high-risk list covers AI used by courts, credit scoring, life and health insurance pricing, employment, and access to public benefits. Ordinary law-firm tools and most insurance lines are outside it. Deployers must keep logs at least six months; providers keep documentation ten years.","u":"https://eur-lex.europa.eu/eli/reg/2024/1689/oj","k":"official"},
-{"g":"Regulation","c":"Harmonised EU standards or guidance on logging are available to build against","s":"corrected","n":"Not yet. One standard is cited (EN 18286, quality management, Oct 2026). Nothing on logging; the high-risk classification guidelines are still a draft.","u":"https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj","k":"official"},
-{"g":"Regulation","c":"AI Act fines: up to €15M or 3% of turnover for high-risk breaches; €35M or 7% for prohibited practices","s":"confirmed","n":"Article 99; lower caps for small firms.","u":"https://eur-lex.europa.eu/eli/reg/2024/1689/oj","k":"official"},
-{"g":"Regulation","c":"US states must redetermine Medicaid expansion adults every six months from 2027","s":"confirmed","n":"Applies to renewals scheduled on or after 1 Jan 2027. The work requirement starts the same day, but on 13 Nov 2026 CMS let states delay enforcing it until 30 Jun 2027.","u":"https://www.kff.org/quick-insights/cms-announces-optional-6-month-delay-for-enforcing-medicaid-work-requirements/","k":"official / research"},
-{"g":"Regulation","c":"US payers must answer prior-authorization requests in 72 hours or 7 days and expose a Prior Authorization API by 1 Jan 2027","s":"confirmed","n":"CMS-0057-F. Covers Medicare Advantage, Medicaid/CHIP and exchange plans; excludes drugs (a proposed rule would add them from Oct 2027). No delay found.","u":"https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f","k":"official"},
-{"g":"Regulation","c":"US states restrict insurers' use of AI to deny care","s":"confirmed","n":"California SB 1120 (Jan 2025), Washington, Iowa and Maryland (mid-2026), Utah and Georgia (Jan 2027); several more whose dates were not verified.","u":"https://www.hklaw.com/en/insights/publications/2026/05/states-continue-efforts-to-regulate-ai-in-healthcare","k":"law firm"},
-{"g":"Regulation","c":"US financial and legal AI governance creates dated obligations","s":"corrected","n":"It does not. FINRA, NYDFS and ABA Opinion 512 are guidance. The one dated state law is Colorado SB 26-189, a narrower automated-decision law effective 1 Jan 2027.","u":"https://www.hklaw.com/en/insights/publications/2026/05/colorado-governor-signs-sb-189","k":"law firm"},
-{"g":"Regulation","c":"Y Combinator's Winter 2027 requests include benefits, city hall, air-gapped and owned-intelligence categories","s":"corrected","n":"Confirmed, with titles corrected. The eleven are: Startups in a World of Abundant Space Access; The $15-an-Hour Expert; Robots Made in America; LLMs That Write Well; Plaid for Government Benefits; Wall Street for the Physical Buildout; Vertical Foundation Models; AI for City Hall; Data Center Supply Chain; AI for the Air-Gapped Economy; Own Your Intelligence.","u":"https://www.ycombinator.com/rfs","k":"official"},
-
-{"g":"Funding and deals","c":"Sierra: $1.75B Series F at $30B (23 Nov 2026); $950M at $15.8B (May 2026); $400M+ ARR","s":"confirmed","n":"Round confirmed by the chief executive and TechCrunch. ARR is company-reported.","u":"https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/","k":"press + primary"},
-{"g":"Funding and deals","c":"Harvey: $550M at $15.5B (9 Sep 2026), $400M+ ARR","s":"confirmed","n":"Company announcement. The $350M figure for August is a press report, not company-confirmed.","u":"https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence","k":"primary"},
-{"g":"Funding and deals","c":"Legora: $550M Series E at $8.8B (21 Oct 2026), >$200M ARR","s":"confirmed","n":"ARR is company-stated.","u":"https://news.bgov.com/legal-ops-and-tech/legal-ai-startup-legora-raises-550-million-for-us-expansion","k":"press"},
-{"g":"Funding and deals","c":"Norm AI: $120M Series C at $1.2B (7 Jul 2026)","s":"confirmed","n":"Led by Khosla.","u":"https://news.bloomberglaw.com/us-law-week/ai-legal-startup-norm-valued-at-1-2-billion-in-funding-round","k":"press"},
-{"g":"Funding and deals","c":"Cursor acquired by SpaceX for $60B","s":"confirmed","n":"All-stock; announced 16 Jun, closed 14 Aug 2026.","u":"https://news.bgov.com/mergers-and-acquisitions/spacex-completes-its-60-billion-cursor-acquisition","k":"press"},
-{"g":"Funding and deals","c":"Eval and observability vendors were absorbed: Weights & Biases, Arize, Galileo, Fiddler","s":"corrected","n":"Details added. W&B → CoreWeave (closed May 2025; ~$1.7B is a reported price). Arize → Dynatrace for $915M (closed 1 Oct 2026). Galileo → Cisco/Splunk (closed 22 May 2026, price undisclosed). Fiddler → CrowdStrike is signed (3 Nov 2026) but not closed.","u":"https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/","k":"primary"},
-{"g":"Funding and deals","c":"LangChain: $300M Series C at about $3.0B","s":"corrected","n":"November 2026, not September. Only secondary coverage was found.","u":"https://unite.ai/langchain-secures-300m-series-c-at-3b-valuation-for-agent-governance","k":"secondary only"},
-{"g":"Funding and deals","c":"Braintrust $80M at $800M; Patronus $50M Series B; Judgment Labs $32M; Coval $28M Series A; Plurai $13M seed","s":"confirmed","n":"Judgment Labs' $32M is seed and Series A combined.","u":"https://www.axios.com/pro/enterprise-software-deals/2026/02/17/ai-observability-braintrust-80-million-800-million","k":"press + primary"},
-{"g":"Funding and deals","c":"Avoca AI \"raised $1B\"","s":"corrected","n":"It raised $125M+ in total at a $1B valuation (27 Apr 2026).","u":"https://avoca.ai/blog/avoca-raises-125m-series-b-1b-valuation","k":"primary"},
-{"g":"Funding and deals","c":"Poolside \"acquired for $7B\"; Fin \"acquired for $3.6B\"","s":"corrected","n":"Poolside was not acquired: Nvidia paid for a licence and hired most of the staff, about $7B in total, and Poolside stays independent. Salesforce agreed to buy Fin (formerly Intercom) for about $3.6B in June 2026; closing was not verified.","u":"https://www.wlrk.com/transaction/salesforce-in-its-3-6-billion-acquisition-of-fin-formerly-intercom/","k":"primary / press"},
-{"g":"Funding and deals","c":"Salesforce Agentforce: $2 per conversation, $1.4B ARR","s":"corrected","n":"The $1.4B was Agentforce and Data 360 combined at 31 Oct 2025. Agentforce alone was about $540M then and $800M at 31 Jan 2026. Pricing now also includes per-action credits.","u":"https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/","k":"primary"},
-{"g":"Funding and deals","c":"Intercom Fin: $0.99 per resolution, \"$1M to $100M ARR\"","s":"corrected","n":"The price is confirmed. More than $100M ARR is supported by secondary sources; the \"$1M to $100M\" framing could not be sourced.","u":"https://stripe.com/en-br/customers/fin-ai","k":"primary (price)"},
-{"g":"Funding and deals","c":"Cohere Health: $90M Series C; >12M prior-authorization requests a year","s":"confirmed","n":"14 May 2025. The release says \"nearly 600,000\" providers.","u":"https://coherehealth.com/news/cohere-health-90m-series-c-ai-platform-expansion","k":"primary"},
-{"g":"Funding and deals","c":"Character.AI filed for Chapter 11 on 12 Oct 2026","s":"confirmed","n":"A sale process, with a $20M stalking-horse bid for the IP.","u":"https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/","k":"press"},
-{"g":"Funding and deals","c":"monday.com \"replaced its 100-person SDR team\" with agents in Jan 2026","s":"corrected","n":"About 100 inbound SDRs were moved off lead qualification and reportedly redeployed. The January date is unverified.","u":"","k":"secondary only"},
-{"g":"Funding and deals","c":"OpenEvidence valued at $15B; Togal.AI ~$22.65M raised","s":"reported","n":"Both rest on trackers or secondary coverage only.","u":"https://www.cbinsights.com/company/togalai/financials","k":"secondary only"},
-
-{"g":"Market and adoption","c":"Enterprise AI spend at a $176.8B annualised run rate (Sep 2026), up 5.4× from $33B","s":"confirmed","n":"Menlo Ventures' own bottom-up model, not measured spend; survey of about 400 US decision-makers. Menlo's previous report gave $37B for 2025, so the baseline was restated.","u":"https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/","k":"original"},
-{"g":"Market and adoption","c":"Vertical AI $10.1B in 2026: healthcare $3.7B, legal $1.8B, customer success $2.7B","s":"corrected","n":"Healthcare and legal confirmed. Customer success is a horizontal category and is not part of the $10.1B. The \"US enterprise\" label is unsupported.","u":"https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/","k":"original"},
-{"g":"Market and adoption","c":"Scribes $950M with two of every three new dollars going to Microsoft and Epic; pharma AI $30M → $700M; payers lag providers 19×","s":"confirmed","n":"Menlo healthcare report, 550 executives surveyed. Payers $150M against providers $2.9B.","u":"https://menlovc.com/perspective/2026-the-state-of-ai-in-healthcare/","k":"original"},
-{"g":"Market and adoption","c":"Gartner: over 40% of agentic AI projects cancelled by end-2027","s":"confirmed","n":"A prediction from June 2025, not a measurement.","u":"https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027","k":"original"},
-{"g":"Market and adoption","c":"Gartner: 60% of engineering teams on AI evaluation and observability platforms by 2028, from 18% in 2025","s":"reported","n":"Seen only on a vendor's reprint page; Gartner's original is paywalled.","u":"https://www.splunk.com/en_us/form/gartner-market-guide-for-ai.html","k":"vendor reprint"},
-{"g":"Market and adoption","c":"Gartner: $985B of software with agentic features by 2030; $234B of application spend exposed; cost per resolution above $3 by 2030","s":"corrected","n":"Three separate Gartner outputs. The $234B is spend exposed, not lost. The $3 figure is customer service only. The $985B definition could not be read.","u":"https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence","k":"original"},
-{"g":"Market and adoption","c":"S&P Global: 42% of companies abandoned most AI initiatives","s":"confirmed","n":"Survey from early 2025, before production; up from 17%.","u":"https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/generative-ai-shows-rapid-growth-but-yields-mixed-results","k":"original"},
-{"g":"Market and adoption","c":"57% of developers have agents in production; 77% of business API usage is automation","s":"confirmed","n":"LangChain's self-selected survey (Dec 2025) and Anthropic's own traffic sample (Sep 2025). Both are a year old.","u":"https://langchain.com/state-of-agent-engineering","k":"original"},
-{"g":"Market and adoption","c":"KPMG: 25% of large US organisations \"running\" multi-agent systems in Oct 2026","s":"corrected","n":"Published 24 Sep 2026; the wording is \"developing or implementing\"; 314 leaders surveyed.","u":"https://kpmg.com/us/en/media/news/q3-ai-pulse-2026.html","k":"original"},
-{"g":"Market and adoption","c":"AI took 64% of global venture funding in Q3 2026 ($102B of $159B)","s":"confirmed","n":"Crunchbase only. Another tracker puts the quarter's total at $187B.","u":"https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/","k":"original"},
-{"g":"Market and adoption","c":"431 venture-backed shutdowns since 2023: 70% ran out of capital, 43% poor fit","s":"confirmed","n":"CB Insights; percentages are of the 385 with identifiable reasons, and reasons overlap.","u":"https://www.cbinsights.com/research/report/startup-failure-reasons-top/","k":"original"},
-{"g":"Market and adoption","c":"Seat-based pricing fell from 21% to 15% of vendors; hybrid rose to 41%","s":"corrected","n":"That is the 2025 survey. The 2026 edition has hybrid rising from 25% to 37%.","u":"https://www.growthunhinged.com/p/2025-state-of-b2b-monetization","k":"original"},
-{"g":"Market and adoption","c":"\"Microsoft stopped reporting Copilot seat counts\"; 80% of Anthropic's H1 revenue was consumption","s":"corrected","n":"Microsoft omitted the number for one quarter. The Anthropic figure is confirmed from its S-1: $13.1B of $16.3B.","u":"https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm","k":"original"},
-{"g":"Market and adoption","c":"Only 4.6% of new AI subscription apps reach $10k a month within two years (a16z)","s":"corrected","n":"The figure is RevenueCat's and covers all new subscription apps, not AI apps.","u":"https://www.revenuecat.com/state-of-subscription-apps-2026/","k":"original"},
-{"g":"Market and adoption","c":"Median forecast for standalone AI agents is about $49B by 2030","s":"untraced","n":"No citable publisher. Individual market-research forecasts cluster at $48–53B, so the range is plausible, but it is not an independent source.","u":"","k":"none"},
-{"g":"Market and adoption","c":"Legal AI raised a record $4.08B in 2025","s":"untraced","n":"Crunchbase says more than $4B, later $4.6B, for legal and legal tech broadly.","u":"https://news.crunchbase.com/venture/legal-tech-startuo-funding-down-ai-acquisitions-2026/","k":"original"},
-{"g":"Market and adoption","c":"ChatGPT 900M weekly users (Feb 2026), 1.2B (Sep 2026); Gemini 1B+ monthly","s":"reported","n":"900M and Gemini's figure are confirmed; 1.2B appears only on secondary sites. Weekly and monthly counts are not comparable.","u":"https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users","k":"press"}
+{
+"g": "Regulation",
+"c": "EU AI Act high-risk obligations apply from 2 Dec 2027 (standalone, Annex III) and 2 Aug 2028 (embedded in regulated products)",
+"s": "confirmed",
+"n": "Now adopted law: Regulation (EU) 2026/1744, in the Official Journal 24 Jul 2026, in force 27 Jul 2026. The original page treated this as provisional.",
+"u": "https://www.consilium.europa.eu/en/policies/artificial-intelligence/timeline-artificial-intelligence/",
+"k": "official"
+},
+{
+"g": "Regulation",
+"c": "The AI Act forces legal and financial agents to keep an evidence trail",
+"s": "corrected",
+"n": "Only partly. The high-risk list covers AI used by courts, credit scoring, life and health insurance pricing, employment, and access to public benefits. Ordinary law-firm tools and most insurance lines are outside it. Deployers must keep logs at least six months; providers keep documentation ten years.",
+"u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+"k": "official"
+},
+{
+"g": "Regulation",
+"c": "Harmonised EU standards or guidance on logging are available to build against",
+"s": "corrected",
+"n": "Not yet. One standard is cited (EN 18286, quality management, Oct 2026). Nothing on logging; the high-risk classification guidelines are still a draft.",
+"u": "https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj",
+"k": "official"
+},
+{
+"g": "Regulation",
+"c": "AI Act fines: up to €15M or 3% of turnover for high-risk breaches; €35M or 7% for prohibited practices",
+"s": "confirmed",
+"n": "Article 99; lower caps for small firms.",
+"u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+"k": "official"
+},
+{
+"g": "Regulation",
+"c": "US states must redetermine Medicaid expansion adults every six months from 2027",
+"s": "confirmed",
+"n": "Applies to renewals scheduled on or after 1 Jan 2027. The work requirement starts the same day, but on 13 Nov 2026 CMS let states delay enforcing it until 30 Jun 2027.",
+"u": "https://www.kff.org/quick-insights/cms-announces-optional-6-month-delay-for-enforcing-medicaid-work-requirements/",
+"k": "official / research"
+},
+{
+"g": "Regulation",
+"c": "US payers must answer prior-authorization requests in 72 hours or 7 days and expose a Prior Authorization API by 1 Jan 2027",
+"s": "confirmed",
+"n": "CMS-0057-F. Covers Medicare Advantage, Medicaid/CHIP and exchange plans; excludes drugs (a proposed rule would add them from Oct 2027). No delay found.",
+"u": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f",
+"k": "official"
+},
+{
+"g": "Regulation",
+"c": "US states restrict insurers' use of AI to deny care",
+"s": "confirmed",
+"n": "California SB 1120 (Jan 2025), Washington, Iowa and Maryland (mid-2026), Utah and Georgia (Jan 2027); several more whose dates were not verified.",
+"u": "https://www.hklaw.com/en/insights/publications/2026/05/states-continue-efforts-to-regulate-ai-in-healthcare",
+"k": "law firm"
+},
+{
+"g": "Regulation",
+"c": "US financial and legal AI governance creates dated obligations",
+"s": "corrected",
+"n": "It does not. FINRA, NYDFS and ABA Opinion 512 are guidance. The one dated state law is Colorado SB 26-189, a narrower automated-decision law effective 1 Jan 2027.",
+"u": "https://www.hklaw.com/en/insights/publications/2026/05/colorado-governor-signs-sb-189",
+"k": "law firm"
+},
+{
+"g": "Regulation",
+"c": "Y Combinator's Winter 2027 requests include benefits, city hall, air-gapped and owned-intelligence categories",
+"s": "corrected",
+"n": "Confirmed, with titles corrected. The eleven are: Startups in a World of Abundant Space Access; The $15-an-Hour Expert; Robots Made in America; LLMs That Write Well; Plaid for Government Benefits; Wall Street for the Physical Buildout; Vertical Foundation Models; AI for City Hall; Data Center Supply Chain; AI for the Air-Gapped Economy; Own Your Intelligence.",
+"u": "https://www.ycombinator.com/rfs",
+"k": "official"
+},
+{
+"g": "Funding and deals",
+"c": "Sierra: $1.75B Series F at $30B (23 Nov 2026); $950M at $15.8B (May 2026); $400M+ ARR",
+"s": "confirmed",
+"n": "Round confirmed by the chief executive and TechCrunch. ARR is company-reported.",
+"u": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+"k": "press + primary"
+},
+{
+"g": "Funding and deals",
+"c": "Harvey: $550M at $15.5B (9 Sep 2026), $400M+ ARR",
+"s": "confirmed",
+"n": "Company announcement. The $350M figure for August is a press report, not company-confirmed.",
+"u": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
+"k": "primary"
+},
+{
+"g": "Funding and deals",
+"c": "Legora: $550M Series E at $8.8B (21 Oct 2026), >$200M ARR",
+"s": "confirmed",
+"n": "ARR is company-stated.",
+"u": "https://news.bgov.com/legal-ops-and-tech/legal-ai-startup-legora-raises-550-million-for-us-expansion",
+"k": "press"
+},
+{
+"g": "Funding and deals",
+"c": "Norm AI: $120M Series C at $1.2B (7 Jul 2026)",
+"s": "confirmed",
+"n": "Led by Khosla.",
+"u": "https://news.bloomberglaw.com/us-law-week/ai-legal-startup-norm-valued-at-1-2-billion-in-funding-round",
+"k": "press"
+},
+{
+"g": "Funding and deals",
+"c": "Cursor acquired by SpaceX for $60B",
+"s": "confirmed",
+"n": "All-stock; announced 16 Jun, closed 14 Aug 2026.",
+"u": "https://news.bgov.com/mergers-and-acquisitions/spacex-completes-its-60-billion-cursor-acquisition",
+"k": "press"
+},
+{
+"g": "Funding and deals",
+"c": "Eval and observability vendors were absorbed: Weights & Biases, Arize, Galileo, Fiddler",
+"s": "corrected",
+"n": "Details added. W&B → CoreWeave (closed May 2025; ~$1.7B is a reported price). Arize → Dynatrace for $915M (closed 1 Oct 2026). Galileo → Cisco/Splunk (closed 22 May 2026, price undisclosed). Fiddler → CrowdStrike is signed (3 Nov 2026) but not closed.",
+"u": "https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
+"k": "primary"
+},
+{
+"g": "Funding and deals",
+"c": "LangChain: $300M Series C at about $3.0B",
+"s": "corrected",
+"n": "November 2026, not September. Only secondary coverage was found.",
+"u": "https://unite.ai/langchain-secures-300m-series-c-at-3b-valuation-for-agent-governance",
+"k": "secondary only"
+},
+{
+"g": "Funding and deals",
+"c": "Braintrust $80M at $800M; Patronus $50M Series B; Judgment Labs $32M; Coval $28M Series A; Plurai $13M seed",
+"s": "confirmed",
+"n": "Judgment Labs' $32M is seed and Series A combined.",
+"u": "https://www.axios.com/pro/enterprise-software-deals/2026/02/17/ai-observability-braintrust-80-million-800-million",
+"k": "press + primary"
+},
+{
+"g": "Funding and deals",
+"c": "Avoca AI \"raised $1B\"",
+"s": "corrected",
+"n": "It raised $125M+ in total at a $1B valuation (27 Apr 2026).",
+"u": "https://avoca.ai/blog/avoca-raises-125m-series-b-1b-valuation",
+"k": "primary"
+},
+{
+"g": "Funding and deals",
+"c": "Poolside \"acquired for $7B\"; Fin \"acquired for $3.6B\"",
+"s": "corrected",
+"n": "Poolside was not acquired: Nvidia paid for a licence and hired most of the staff, about $7B in total, and Poolside stays independent. Salesforce agreed to buy Fin (formerly Intercom) for about $3.6B in June 2026; closing was not verified.",
+"u": "https://www.wlrk.com/transaction/salesforce-in-its-3-6-billion-acquisition-of-fin-formerly-intercom/",
+"k": "primary / press"
+},
+{
+"g": "Funding and deals",
+"c": "Salesforce Agentforce: $2 per conversation, $1.4B ARR",
+"s": "corrected",
+"n": "The $1.4B was Agentforce and Data 360 combined at 31 Oct 2025. Agentforce alone was about $540M then and $800M at 31 Jan 2026. Pricing now also includes per-action credits.",
+"u": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/",
+"k": "primary"
+},
+{
+"g": "Funding and deals",
+"c": "Intercom Fin: $0.99 per resolution, \"$1M to $100M ARR\"",
+"s": "corrected",
+"n": "The price is confirmed. More than $100M ARR is supported by secondary sources; the \"$1M to $100M\" framing could not be sourced.",
+"u": "https://stripe.com/en-br/customers/fin-ai",
+"k": "primary (price)"
+},
+{
+"g": "Funding and deals",
+"c": "Cohere Health: $90M Series C; >12M prior-authorization requests a year",
+"s": "confirmed",
+"n": "14 May 2025. The release says \"nearly 600,000\" providers.",
+"u": "https://coherehealth.com/news/cohere-health-90m-series-c-ai-platform-expansion",
+"k": "primary"
+},
+{
+"g": "Funding and deals",
+"c": "Character.AI filed for Chapter 11 on 12 Oct 2026",
+"s": "confirmed",
+"n": "A sale process, with a $20M stalking-horse bid for the IP.",
+"u": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+"k": "press"
+},
+{
+"g": "Funding and deals",
+"c": "monday.com \"replaced its 100-person SDR team\" with agents in Jan 2026",
+"s": "corrected",
+"n": "About 100 inbound SDRs were moved off lead qualification and reportedly redeployed. The January date is unverified.",
+"u": "",
+"k": "secondary only"
+},
+{
+"g": "Funding and deals",
+"c": "OpenEvidence valued at $15B; Togal.AI ~$22.65M raised",
+"s": "reported",
+"n": "Both rest on trackers or secondary coverage only.",
+"u": "https://www.cbinsights.com/company/togalai/financials",
+"k": "secondary only"
+},
+{
+"g": "Market and adoption",
+"c": "Enterprise AI spend at a $176.8B annualised run rate (Sep 2026), up 5.4× from $33B",
+"s": "confirmed",
+"n": "Menlo Ventures' own bottom-up model, not measured spend; survey of about 400 US decision-makers. Menlo's previous report gave $37B for 2025, so the baseline was restated.",
+"u": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "Vertical AI $10.1B in 2026: healthcare $3.7B, legal $1.8B, customer success $2.7B",
+"s": "corrected",
+"n": "Healthcare and legal confirmed. Customer success is a horizontal category and is not part of the $10.1B. The \"US enterprise\" label is unsupported.",
+"u": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "Scribes $950M with two of every three new dollars going to Microsoft and Epic; pharma AI $30M → $700M; payers lag providers 19×",
+"s": "confirmed",
+"n": "Menlo healthcare report, 550 executives surveyed. Payers $150M against providers $2.9B.",
+"u": "https://menlovc.com/perspective/2026-the-state-of-ai-in-healthcare/",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "Gartner: over 40% of agentic AI projects cancelled by end-2027",
+"s": "confirmed",
+"n": "A prediction from June 2025, not a measurement.",
+"u": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "Gartner: 60% of engineering teams on AI evaluation and observability platforms by 2028, from 18% in 2025",
+"s": "reported",
+"n": "Seen only on a vendor's reprint page; Gartner's original is paywalled.",
+"u": "https://www.splunk.com/en_us/form/gartner-market-guide-for-ai.html",
+"k": "vendor reprint"
+},
+{
+"g": "Market and adoption",
+"c": "Gartner: $985B of software with agentic features by 2030; $234B of application spend exposed; cost per resolution above $3 by 2030",
+"s": "corrected",
+"n": "Three separate Gartner outputs. The $234B is spend exposed, not lost. The $3 figure is customer service only. The $985B definition could not be read.",
+"u": "https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "S&P Global: 42% of companies abandoned most AI initiatives",
+"s": "confirmed",
+"n": "Survey from early 2025, before production; up from 17%.",
+"u": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/generative-ai-shows-rapid-growth-but-yields-mixed-results",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "57% of developers have agents in production; 77% of business API usage is automation",
+"s": "confirmed",
+"n": "LangChain's self-selected survey (Dec 2025) and Anthropic's own traffic sample (Sep 2025). Both are a year old.",
+"u": "https://langchain.com/state-of-agent-engineering",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "KPMG: 25% of large US organisations \"running\" multi-agent systems in Oct 2026",
+"s": "corrected",
+"n": "Published 24 Sep 2026; the wording is \"developing or implementing\"; 314 leaders surveyed.",
+"u": "https://kpmg.com/us/en/media/news/q3-ai-pulse-2026.html",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "AI took 64% of global venture funding in Q3 2026 ($102B of $159B)",
+"s": "confirmed",
+"n": "Crunchbase only. Another tracker puts the quarter's total at $187B.",
+"u": "https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "431 venture-backed shutdowns since 2023: 70% ran out of capital, 43% poor fit",
+"s": "confirmed",
+"n": "CB Insights; percentages are of the 385 with identifiable reasons, and reasons overlap.",
+"u": "https://www.cbinsights.com/research/report/startup-failure-reasons-top/",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "Seat-based pricing fell from 21% to 15% of vendors; hybrid rose to 41%",
+"s": "corrected",
+"n": "That is the 2025 survey. The 2026 edition has hybrid rising from 25% to 37%.",
+"u": "https://www.growthunhinged.com/p/2025-state-of-b2b-monetization",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "\"Microsoft stopped reporting Copilot seat counts\"; 80% of Anthropic's H1 revenue was consumption",
+"s": "corrected",
+"n": "Microsoft omitted the number for one quarter. The Anthropic figure is confirmed from its S-1: $13.1B of $16.3B.",
+"u": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "Only 4.6% of new AI subscription apps reach $10k a month within two years (a16z)",
+"s": "corrected",
+"n": "The figure is RevenueCat's and covers all new subscription apps, not AI apps.",
+"u": "https://www.revenuecat.com/state-of-subscription-apps-2026/",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "Median forecast for standalone AI agents is about $49B by 2030",
+"s": "untraced",
+"n": "No citable publisher. Individual market-research forecasts cluster at $48–53B, so the range is plausible, but it is not an independent source.",
+"u": "",
+"k": "none"
+},
+{
+"g": "Market and adoption",
+"c": "Legal AI raised a record $4.08B in 2025",
+"s": "untraced",
+"n": "Crunchbase says more than $4B, later $4.6B, for legal and legal tech broadly.",
+"u": "https://news.crunchbase.com/venture/legal-tech-startuo-funding-down-ai-acquisitions-2026/",
+"k": "original"
+},
+{
+"g": "Market and adoption",
+"c": "ChatGPT 900M weekly users (Feb 2026), 1.2B (Sep 2026); Gemini 1B+ monthly",
+"s": "reported",
+"n": "900M and Gemini's figure are confirmed; 1.2B appears only on secondary sites. Weekly and monthly counts are not comparable.",
+"u": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users",
+"k": "press"
+},
+{
+"g": "Second round",
+"c": "The IRS requires project-level detail for the research credit on returns filed in 2027",
+"s": "confirmed",
+"n": "Form 6765 Section G is required for tax years beginning after 2025. Small filers are exempt.",
+"u": "https://www.irs.gov/instructions/i6765",
+"k": "official"
+},
+{
+"g": "Second round",
+"c": "US tariff refunds after the Supreme Court's February 2026 ruling are a large open pool",
+"s": "corrected",
+"n": "Mostly claimed already. By 2 Oct 2026 customs had accepted about $136.6B for processing; the contested remainder is about $11.4B and depends on an appeal.",
+"u": "https://finance.yahoo.com/economy/policy/articles/cbp-starts-paying-ieepa-tariff-144200351.html",
+"k": "press"
+},
+{
+"g": "Second round",
+"c": "Card chargeback recovery is open to a new entrant",
+"s": "corrected",
+"n": "Stripe ships it built in at 30% of the amount won; Chargeflow charges 25% and raised $35M.",
+"u": "https://docs.stripe.com/disputes/smart-disputes",
+"k": "primary"
+},
+{
+"g": "Second round",
+"c": "Ownwell: $50M Series B, a 25% contingency fee, 86% success over a million appeals",
+"s": "confirmed",
+"n": "Round is $30M equity plus $20M debt. Success rate and volume are company-reported.",
+"u": "https://www.housingwire.com/articles/ownwell-property-tax-appeal-funding/",
+"k": "press"
+},
+{
+"g": "Second round",
+"c": "Long Lake has made 40 acquisitions, including a $6.3B take-private of Amex GBT",
+"s": "confirmed",
+"n": "Closed 29 Sep 2026 with a $1.5B term loan. Operating results (doubled earnings in its first cohort) are self-reported.",
+"u": "https://dealroom.co/news/157652-long-lake-completes-6-3b-take-private-of-amex-gbt-its-40th-acquisition/",
+"k": "press"
+},
+{
+"g": "Second round",
+"c": "AI-enabled service firms earn software-like margins",
+"s": "corrected",
+"n": "Not shown. Every before-and-after figure found is company- or investor-reported and several are targets. Listed outsourcers that adopted AI trade at 5–23× earnings.",
+"u": "https://www.fortune.com/2025/06/27/ai-rollup-investment-strategy",
+"k": "press"
+},
+{
+"g": "Second round",
+"c": "Insurers are excluding generative AI from standard liability cover",
+"s": "confirmed",
+"n": "Exclusion forms optional from Jan 2026; 2,369 filing records in 49 states by mid-2026, per one trade source. No court has interpreted one.",
+"u": "https://www.insurancebusinessmag.com/us/news/cyber/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx",
+"k": "press"
+},
+{
+"g": "Second round",
+"c": "Insurance for AI agent errors is an established market",
+"s": "corrected",
+"n": "Capacity exists (up to $25M per insured through Lloyd's), but no provider publishes a policy count, premium volume or paid claim.",
+"u": "https://www.armilla.ai/",
+"k": "primary"
+},
+{
+"g": "Second round",
+"c": "AI-security startups are being acquired at a rapid pace",
+"s": "reported",
+"n": "About 40 deals in the first three quarters of 2026 against 10 in 2025, per an advisory firm quoted in trade press; the page could not be opened. Several prices are reported, not confirmed.",
+"u": "https://www.darkreading.com/cybersecurity-analytics/ai-scramble-cybersecurity-ma-boom",
+"k": "press"
+},
+{
+"g": "Second round",
+"c": "Screen-driving agents are a commodity",
+"s": "confirmed",
+"n": "Anthropic and OpenAI offer it as a standard tool; Microsoft bundles it at a few credits per step; one open-source vendor prices a browser task at $0.006.",
+"u": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use",
+"k": "primary"
+},
+{
+"g": "Second round",
+"c": "UiPath is being displaced by agents",
+"s": "corrected",
+"n": "Not yet. Recurring revenue was $1.94B, up 12%, in its second fiscal quarter of 2027.",
+"u": "https://ir.uipath.com/news/detail/461/uipath-reports-second-quarter-fiscal-2027-financial-results/",
+"k": "primary"
+},
+{
+"g": "Second round",
+"c": "Engineering agents are sold on outcomes",
+"s": "corrected",
+"n": "Mostly usage-metered: tokens, credits, steps or agent-minutes. One vendor, Mechanical Orchard, bills only for code accepted as equivalent. AWS offers mainframe transformation free.",
+"u": "https://aws.amazon.com/transform/pricing",
+"k": "primary"
+},
+{
+"g": "Second round",
+"c": "OpenAI's in-chat checkout proved agent commerce",
+"s": "corrected",
+"n": "Launched Sep 2025 and scaled back in Mar 2026 after roughly a dozen to thirty merchants went live.",
+"u": "https://www.forrester.com/blogs/what-it-means-that-the-leader-in-agentic-commerce-just-pulled-back/",
+"k": "analyst"
+},
+{
+"g": "Second round",
+"c": "Profound raised $180M at a $1.8B valuation for visibility in AI answers",
+"s": "confirmed",
+"n": "Company newsroom, Sep 2026. Revenue is not disclosed.",
+"u": "https://www.tryprofound.com/newsroom",
+"k": "primary"
+},
+{
+"g": "Second round",
+"c": "Mercor reached about $2B in gross run-rate revenue",
+"s": "reported",
+"n": "A third-party estimate and the chief executive's statement, Jun 2026; 60–70% is paid out to contractors.",
+"u": "https://sacra.com/c/mercor/",
+"k": "estimate"
+},
+{
+"g": "Second round",
+"c": "The EU anti-money-laundering regulation applies from 10 July 2027",
+"s": "confirmed",
+"n": "Regulation (EU) 2024/1624. Not re-read in this round.",
+"u": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj",
+"k": "official"
+},
+{
+"g": "Second round",
+"c": "Drug-safety and regulatory-writing agents are lightly funded",
+"s": "reported",
+"n": "Two rounds of about $12–13M were seen, both only in search summaries. The absence of others was not established.",
+"u": "",
+"k": "secondary only"
+},
+{
+"g": "Second round",
+"c": "Basis raised $100M at $1.15B and serves about 30% of the 25 largest accounting firms",
+"s": "confirmed",
+"n": "Feb 2026. Customer share is company-reported.",
+"u": "https://www.cpapracticeadvisor.com/2026/02/24/basis-raises-100-million-to-deploy-ai-agents-for-accounting-firms/178759/",
+"k": "press"
+}
 ]

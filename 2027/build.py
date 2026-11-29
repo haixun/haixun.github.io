@@ -21,13 +21,23 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 esc = html.escape
 IDEAS = json.loads((HERE / "data/ideas.json").read_text(encoding="utf-8"))
+for it in IDEAS:
+    it["set"] = 1
+# The second set: areas outside the original fourteen, researched in the second round.  "orig" is 0 for these.
+if (HERE / "data/ideas2.json").exists():
+    for it in json.loads((HERE / "data/ideas2.json").read_text(encoding="utf-8")):
+        it["set"] = 2
+        it["orig"] = 0
+        IDEAS.append(it)
+NIDEAS = len(IDEAS)
+ROUND2 = (HERE / "content/round2.html").read_text(encoding="utf-8") if (HERE / "content/round2.html").exists() else ""
 CLAIMS = json.loads((HERE / "data/claims.json").read_text(encoding="utf-8"))
 CRIT = [("catalyst", "Dated catalyst", "A 2027 forcing function that is law or contract, not a forecast"),
         ("payer", "Existing payer", "A buyer who already pays for this labour, so an outcome can be priced against it"),
         ("moat", "Moat", "Data, integrations or regulatory position that compound"),
         ("open", "Open wedge", "How uncrowded the specific wedge is"),
         ("unbundled", "Bundling-proof", "How unlikely a platform, lab or system of record is to ship it as a feature")]
-REVISED = "28 November 2026"
+REVISED = "29 November 2026"
 DEEP = [  # (idea number, file, card title, one-line verdict)
     (4, "prior-auth-and-denials.html", "Healthcare prior-authorization and denial agent", ""),
     (9, "medicaid-renewals.html", "Medicaid renewals and benefits verification", ""),
@@ -39,7 +49,7 @@ for i, (n, f, t, v) in enumerate(DEEP):
         DEEP[i] = (n, f, t, json.loads(meta.read_text(encoding="utf-8"))["verdict"])
 DEEP_BY = {n: (f, t, v) for n, f, t, v in DEEP if (HERE / "content" / f).exists()}
 
-ranked = sorted(IDEAS, key=lambda it: (-sum(it["scores"]), it["orig"]))
+ranked = sorted(IDEAS, key=lambda it: (-sum(it["scores"]), it["n"]))
 for r, it in enumerate(ranked, 1):
     it["rank"] = r
 
@@ -81,9 +91,9 @@ def dots(v):
 
 def build_index():
     rows = "".join(
-        f'<tr data-n="{it["n"]}"><td class="rank">{it["rank"]}</td><td><a href="#idea-{it["n"]}"><strong>{esc(it["title"])}</strong></a>'
+        f'<tr data-n="{it["n"]}" data-set="{it["set"]}"><td class="rank">{it["rank"]}</td><td><a href="#idea-{it["n"]}"><strong>{esc(it["title"])}</strong></a>'
         f'{" <a class=dd href=" + DEEP_BY[it["n"]][0] + ">deep dive</a>" if it["n"] in DEEP_BY else ""}'
-        f'<div class="was">was #{it["orig"]}</div></td>'
+        f'<div class="was">{("was #" + str(it["orig"])) if it["orig"] else "new in the second round"}</div></td>'
         + "".join(f'<td class="sc">{dots(v)}</td>' for v in it["scores"]) + f'<td class="tot">{sum(it["scores"])}</td></tr>' for it in ranked)
     sliders = "".join(
         f'<label class="wt" title="{esc(d)}"><span>{esc(l)}</span><input type="range" min="0" max="3" step="1" value="1" data-w="{i}" aria-label="Weight for {esc(l)}"><output>×1</output></label>'
@@ -108,16 +118,17 @@ def build_index():
     top = ranked[0], ranked[1]
     body = f'''
   <header class="hero">
-    <div class="dateline"><span>Revised · {REVISED}</span><span>Domain · AI applications</span><span>14 ideas, scored on five criteria</span></div>
-    <h1>Of fourteen AI startup ideas for 2027, one survived a close look, and only in a narrower form.</h1>
-    <p class="lede">Fourteen ideas, re-ranked after checking the numbers behind them against their original sources and examining three in depth. <strong>The order changed twice.</strong> Checking the evidence demoted the agent control plane that led the first version. Then each of the three deep dives lowered the score of the idea it examined.</p>
+    <div class="dateline"><span>Revised · {REVISED}</span><span>Domain · AI applications</span><span>{NIDEAS} ideas, scored on five criteria</span></div>
+    <h1>Forty-one AI agent startup ideas for 2027, scored. One survived a close look; a handful more have earned one.</h1>
+    <p class="lede">Fourteen original ideas, re-ranked after checking their numbers at source and examining three in depth, then twenty-seven more from a wider search. <strong>The pattern is consistent:</strong> whatever is general-purpose becomes a free feature, whoever holds the record takes the adjacent agent, and scores fall as evidence rises.</p>
 
     <div class="thesis">
       <h2>The answer first</h2>
       <p><strong>The strongest idea is denial appeals for specialty medical practices, priced on what is recovered.</strong> Medicare Advantage plans overturn 80.7% of the prior-authorization denials that are appealed, and only 11.5% are appealed. Practices already pay a share of collections for billing work, and the federal rule that takes effect on 1 January 2027 automates authorization requests but not appeals. The original idea of automating the authorization itself does not hold: the practice's records system is starting to do that for nothing.</p>
       <p><strong>Two other ideas looked better before they were examined.</strong> Medicaid renewals had a statutory date and almost no venture-funded rivals, and scored highest. In fact four vendors and a free federal tool already sell income verification to states, and the incoming Congress has pledged to delay or repeal the requirement. Legal AI for small firms rested on the claim that large-firm vendors leave that segment open; they do not, and Clio bundles AI for it at over $500M of recurring revenue.</p>
       <p><strong>The first version's top pick is an engine, not a company.</strong> The EU AI Act dates are now law, but the high-risk list does not cover ordinary law-firm tools or most insurance lines, no logging standard has been published, and US rules for finance and legal AI are guidance. Four independent evaluation vendors were absorbed by larger platforms in eighteen months.</p>
-      <p><strong>Read the unexamined scores as ceilings.</strong> Every idea looked at closely lost points. The eleven that were not are scored on thinner evidence and would probably lose some too.</p>
+      <p><strong>The second round adds seven candidates worth a closer look:</strong> documentation for the US research tax credit, which a new IRS rule makes heavier on returns filed in 2027; running a small service firm with agents; drug-safety and regulatory writing for pharma; financial-crime casework for banks ahead of an EU rule on 10 July 2027; freight and customs operations; hardware design; and commercial property-tax appeals. <a href="#round2">What the second round found</a>.</p>
+      <p><strong>Read every score outside the deep dives as a ceiling.</strong> Each idea looked at closely lost points, and in the second round the highest scorers often have the thinnest evidence.</p>
       <div class="confidence">
         <span class="conf"><b>{counts.get("confirmed", 0)} of {len(CLAIMS)}</b> load-bearing claims confirmed at source</span>
         <span class="conf"><b>{counts.get("corrected", 0)}</b> corrected in this revision</span>
@@ -135,15 +146,16 @@ def build_index():
   </header>
 
   <nav class="toc" aria-label="Sections">
-    <a href="#ranked">Ranking</a><a href="#deep">Deep dives</a><a href="#evidence">Market evidence</a><a href="#failures">Failures</a>
+    <a href="#ranked">Ranking</a><a href="#deep">Deep dives</a><a href="#round2">Second round</a><a href="#evidence">Market evidence</a><a href="#failures">Failures</a>
     <a href="#niches">Underserved niches</a><a href="#signals">Signals</a><a href="#ledger">Verification ledger</a><a href="#open">Open questions</a>
   </nav>
 
   <section id="ranked">
     <div class="sec-head"><h2>The ranking, and how it is scored</h2><span>Five criteria, 1 to 5 each, equal weights by default</span></div>
     <ul class="crit">{crit_list}</ul>
-    <p class="small">The scores are judgements, made after the verification below, and each idea's card says why it sits where it does. Three ideas were then examined in depth and their scores revised; the other eleven keep scores made on thinner evidence. Change the weights to see how much of the order depends on them.</p>
+    <p class="small">The scores are judgements, made after the verification below, and each idea's card says why it sits where it does. Three ideas were then examined in depth and their scores revised; the rest keep scores made on thinner evidence, and the second-round areas were each researched once. Change the weights to see how much of the order depends on them.</p>
     <div class="weights" role="group" aria-label="Criterion weights">{sliders}<button type="button" id="wreset">Reset weights</button></div>
+    <div class="filters" role="group" aria-label="Which ideas to show"><button type="button" data-set="0" aria-pressed="true">All {NIDEAS}</button><button type="button" data-set="1" aria-pressed="false">The original fourteen</button><button type="button" data-set="2" aria-pressed="false">Second round</button></div>
     <div class="tablewrap" style="margin-bottom:22px">
       <table id="rank">
         <thead><tr><th>#</th><th>Idea</th>{"".join(f"<th title='{esc(d)}'>{esc(l)}</th>" for k, l, d in CRIT)}<th>Score</th></tr></thead>
@@ -159,6 +171,8 @@ def build_index():
     <div class="sec-head"><h2>Three deep dives</h2><span>Each one lowered the score of the idea it examined</span></div>
     <div class="ddgrid">{dd_cards}</div>
   </section>
+
+  {ROUND2}
 
   {frag("evidence.html")}
   {frag("failures.html")}
@@ -179,7 +193,7 @@ def build_index():
   </section>
 
   <section id="ledger">
-    <div class="sec-head"><h2>Verification ledger</h2><span>{len(CLAIMS)} claims the ranking leans on, checked on {REVISED}</span></div>
+    <div class="sec-head"><h2>Verification ledger</h2><span>{len(CLAIMS)} claims the ranking leans on, checked on 28 and 29 November 2026</span></div>
     <p class="small">Each claim was checked against its original publisher where one could be found: the regulation, the company's own announcement or filing, or the analyst's own release. "Corrected" means the first version of this page stated it wrongly or too strongly. "Reported only" means no primary source was found.</p>
     <div class="filters" role="group" aria-label="Filter the ledger"><button type="button" data-lf="all" aria-pressed="true">All ({len(CLAIMS)})</button>{lf}</div>
     <div class="tablewrap"><table class="ledger"><thead><tr><th>Claim</th><th>Status</th><th>What the source says</th></tr></thead><tbody>{ledger}</tbody></table></div>
@@ -197,20 +211,21 @@ def build_index():
     </ul></div>
   </section>
 '''
-    js_ideas = json.dumps([{k: it[k] for k in ("n", "title", "sub", "what", "tags", "fields", "scores", "why", "orig")} for it in IDEAS], ensure_ascii=False)
+    js_ideas = json.dumps([{k: it[k] for k in ("n", "title", "sub", "what", "tags", "fields", "scores", "why", "orig", "set")} for it in IDEAS], ensure_ascii=False)
     script = '''<script>
 var IDEAS = ''' + js_ideas + ''';
 var DEEP = ''' + json.dumps({str(n): f for n, (f, t, v) in DEEP_BY.items()}) + ''';
 var W = [1,1,1,1,1];
 function total(it){var t=0;for(var i=0;i<5;i++)t+=it.scores[i]*W[i];return t;}
-function order(){return IDEAS.slice().sort(function(a,b){return total(b)-total(a)||a.orig-b.orig;});}
+var SET=0;
+function order(){return IDEAS.slice().sort(function(a,b){return total(b)-total(a)||a.n-b.n;});}
 var host=document.getElementById("ideas"), cards={};
 IDEAS.forEach(function(it){
-  var el=document.createElement("article"); el.className="idea"; el.id="idea-"+it.n;
+  var el=document.createElement("article"); el.className="idea"; el.id="idea-"+it.n; el.setAttribute("data-set",it.set);
   var tags=it.tags.map(function(t,i){return '<span class="tag'+(i===0?' timing':'')+'">'+t+'</span>';}).join("");
   var fields=it.fields.map(function(f){return '<div class="field'+(f[2]?' risk':'')+'"><h4>'+f[0]+'</h4><p>'+f[1]+'</p></div>';}).join("");
   var dd=DEEP[it.n]?'<p class="ddline"><a href="'+DEEP[it.n]+'">Read the deep dive →</a></p>':'';
-  el.innerHTML='<div class="idea-top"><div class="idea-num"></div><div class="idea-head"><h3>'+it.title+'</h3><div class="fit">'+it.sub+' · was #'+it.orig+' in the first version</div></div></div>'
+  el.innerHTML='<div class="idea-top"><div class="idea-num"></div><div class="idea-head"><h3>'+it.title+'</h3><div class="fit">'+it.sub+' · '+(it.orig?'was #'+it.orig+' in the first version':'new in the second round')+'</div></div></div>'
     +'<div class="idea-body"><p class="why"><strong>Why it ranks here.</strong> '+it.why+'</p><p class="what">'+it.what+'</p><div class="tags">'+tags+'</div>'+dd+'</div>'
     +'<details class="more"><summary>Who pays, why 2027, market, competition, moat &amp; risks</summary><div class="fields">'+fields+'</div></details>';
   cards[it.n]=el;
@@ -219,14 +234,20 @@ function render(){
   var o=order(), tb=document.querySelector("#rank tbody"), rows={};
   Array.prototype.forEach.call(tb.rows,function(r){rows[r.getAttribute("data-n")]=r;});
   o.forEach(function(it,i){
-    var r=rows[it.n]; r.cells[0].textContent=i+1; r.cells[r.cells.length-1].textContent=total(it); tb.appendChild(r);
-    cards[it.n].querySelector(".idea-num").textContent=i+1; host.appendChild(cards[it.n]);
+    var r=rows[it.n], show=(!SET||it.set===SET); r.cells[0].textContent=i+1; r.cells[r.cells.length-1].textContent=total(it); tb.appendChild(r);
+    r.style.display=show?"":"none";
+    cards[it.n].querySelector(".idea-num").textContent=i+1; cards[it.n].style.display=show?"":"none"; host.appendChild(cards[it.n]);
   });
 }
 var sl=document.querySelectorAll(".wt input");
 Array.prototype.forEach.call(sl,function(s){s.addEventListener("input",function(){W[+s.getAttribute("data-w")]=+s.value;s.nextElementSibling.textContent="×"+s.value;render();});});
 document.getElementById("wreset").addEventListener("click",function(){Array.prototype.forEach.call(sl,function(s){s.value=1;s.nextElementSibling.textContent="×1";});W=[1,1,1,1,1];render();});
 render();
+var sb=document.querySelectorAll("button[data-set]");
+Array.prototype.forEach.call(sb,function(b){b.addEventListener("click",function(){
+  Array.prototype.forEach.call(sb,function(x){x.setAttribute("aria-pressed","false");}); b.setAttribute("aria-pressed","true");
+  SET=+b.getAttribute("data-set"); render();
+});});
 var lb=document.querySelectorAll("[data-lf]");
 Array.prototype.forEach.call(lb,function(b){b.addEventListener("click",function(){
   Array.prototype.forEach.call(lb,function(x){x.setAttribute("aria-pressed","false");}); b.setAttribute("aria-pressed","true");
@@ -236,14 +257,14 @@ Array.prototype.forEach.call(lb,function(b){b.addEventListener("click",function(
     r.style.display=(f==="all"||r.getAttribute("data-s")===f)?"":"none";});
 });});
 </script>'''
-    return shell("AI app startups to build in 2027", body, "Fourteen AI application startup ideas for 2027, scored on five criteria after checking the evidence behind them, with three deep dives.", script)
+    return shell("AI app startups to build in 2027", body, "Forty-one AI agent startup ideas for 2027, scored on five criteria after checking the evidence behind them, with three deep dives.", script)
 
 
 def build_deep(n, f, t):
     it = next(i for i in IDEAS if i["n"] == n)
     body = f'''
   <header class="hero">
-    <div class="dateline"><span><a href="index.html">← AI app startups to build in 2027</a></span><span>Deep dive · ranked {it["rank"]} of 14</span><span>{REVISED}</span></div>
+    <div class="dateline"><span><a href="index.html">← AI app startups to build in 2027</a></span><span>Deep dive · ranked {it["rank"]} of {NIDEAS}</span><span>{REVISED}</span></div>
     {frag(f)}
 '''
     return shell(t + " · 2027 deep dive", body, "A founder-diligence deep dive: " + t + ".")
