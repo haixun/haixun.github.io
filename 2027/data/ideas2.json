@@ -247,14 +247,14 @@
    3,
    2,
    3,
-   3,
-   4
+   2,
+   3
   ],
   "tags": [
    "Insurers began excluding generative AI from general liability in Jan 2026"
   ],
   "what": "Underwriting the errors of AI agents, or certifying agents so that insurers will, so that a vendor can offer a guarantee it could not fund itself.",
-  "why": "The gap is real: standard exclusions are spreading and AI lawsuits rose 137% in a year. But no provider discloses a policy count, premium volume or paid claim, so the market is still pilots.",
+  "why": "Lost two points in its deep dive. Nothing requires an agent to be insured or bonded, the law attributes an agent's acts to its user or deployer, and every bonding precedent examined was created by statute with the profit going to incumbent insurers. What exists is certification with insurance sold to agent vendors, where one company already has $55M and a Lloyd's-backed policy.",
   "fields": [
    [
     "Who pays & why",
