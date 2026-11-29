@@ -1,0 +1,1082 @@
+[
+ {
+  "n": 15,
+  "title": "R&D Tax-Credit Documentation Agent",
+  "sub": "Project-level evidence for a credit companies already claim",
+  "scores": [
+   5,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "IRS Form 6765 Section G: mandatory on returns filed in 2027"
+  ],
+  "what": "An agent that assembles the project-by-project record the US research credit now requires: which engineers worked on what, for how long, on which qualifying activity, tied to tickets, commits and payroll. <strong>Sold to the company or its accounting firm, priced per filing or as a share of the credit.</strong>",
+  "why": "The only recovery idea with a dated rule behind it. From tax years beginning after 2025 the IRS requires project-level detail, so the paperwork burden rises for every claimant at once on returns filed in 2027. Fees and funded entrants could not be found, so the scores for payer and openness are provisional.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Companies claiming the research credit and the specialist firms that prepare the claims. The claim recurs every year."
+   ],
+   [
+    "Why 2027",
+    "Section G of Form 6765 becomes mandatory for tax years beginning after 2025, first due on returns filed in 2027. Small filers are exempt."
+   ],
+   [
+    "Who is already there",
+    "Specialist consultancies and payroll-linked tax products. Fees, funding and market shares were not found in this round."
+   ],
+   [
+    "Evidence quality",
+    "The rule was read at the IRS. Everything about the competitive field is unverified."
+   ],
+   [
+    "Key risks",
+    "Payroll and tax-software vendors could bundle it. The IRS has already shown, with the pandemic-era employee retention credit, that it will pursue aggressive claim mills.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 16,
+  "title": "Commercial Property-Tax Appeals",
+  "sub": "Assessment appeals on contingency, for commercial owners",
+  "scores": [
+   2,
+   5,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "Ownwell: $50M Series B, Feb 2026, at a 25% contingency fee"
+  ],
+  "what": "An agent that checks every assessment in a commercial portfolio against comparable properties, files the appeal, and follows it through the county process, <strong>paid a share of the tax saved.</strong>",
+  "why": "The clearest proof that contingency recovery works as a product: the residential leader charges 25% of savings, reports an 86% success rate over a million appeals, and nothing in the owner's software bundles it. The residential side is taken; the commercial side was not researched.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Property owners and managers. Only 22% of surveyed homeowners have ever appealed; the commercial share was not found."
+   ],
+   [
+    "Why 2027",
+    "No dated catalyst. Appeals run on annual county cycles."
+   ],
+   [
+    "Who is already there",
+    "Ownwell in residential (about $74M raised). Commercial incumbents such as Ryan and Paradigm were not researched."
+   ],
+   [
+    "Evidence quality",
+    "Ownwell's figures are company-reported. The commercial market is an inference."
+   ],
+   [
+    "Key risks",
+    "Ownwell gives away a free appeal packet, which sets a ceiling on price. County procedures are local and fragmented.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 17,
+  "title": "Freight Invoice Audit and Carrier Claims",
+  "sub": "Overcharges, loss and damage, late parcels",
+  "scores": [
+   2,
+   4,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "Three seed-stage entrants in 2026"
+  ],
+  "what": "An agent that audits every freight invoice against the contract and files loss, damage and late-delivery claims with carriers, on contingency.",
+  "why": "Continuous and high-volume, with funded entrants still at seed stage. But transport-management systems already audit before payment, base rates could not be found, and no entrant discloses its price.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Shippers and logistics teams, who today pay audit firms."
+   ],
+   [
+    "Why 2027",
+    "No dated catalyst found."
+   ],
+   [
+    "Who is already there",
+    "Opereit ($2.5M seed), Evos ($9M pre-seed), BackOps ($26M Series A); incumbent audit firms."
+   ],
+   [
+    "Evidence quality",
+    "Thin. Error rates and incumbent fees were not found."
+   ],
+   [
+    "Key risks",
+    "High bundling risk from transport-management software. One entrant's headline number was discrepancies flagged, not money recovered.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 18,
+  "title": "Card Chargeback Recovery",
+  "sub": "Fighting disputed card payments for merchants",
+  "scores": [
+   1,
+   5,
+   2,
+   1,
+   1
+  ],
+  "tags": [
+   "Stripe ships it built in, at 30% of the amount won"
+  ],
+  "what": "An agent that assembles and submits evidence when a customer disputes a card payment.",
+  "why": "Closed. The payment processor bundles it with no integration and charges more than the specialists, who are already well funded at 25%.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Online merchants."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Stripe Smart Disputes; Chargeflow ($35M Series A, 25% fee, 20,000+ merchants claimed); Justt (about $100M raised)."
+   ],
+   [
+    "Evidence quality",
+    "Prices read at source."
+   ],
+   [
+    "Key risks",
+    "The processor owns the dispute data and the merchant relationship.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 19,
+  "title": "Run the Service Firm",
+  "sub": "Own a small services business and let agents do the work",
+  "scores": [
+   2,
+   5,
+   3,
+   3,
+   5
+  ],
+  "tags": [
+   "Long Lake: 40 acquisitions, including a $6.3B take-private in Sep 2026"
+  ],
+  "what": "Instead of selling software to a freight broker, a medical billing company or a title agency, buy or start one and run it with agents. <strong>The customer pays for the service as before; the margin is the product.</strong>",
+  "why": "Scores well because the buyer already pays and nobody can bundle a firm. It is held back by capital, by evidence that is entirely self-reported, and by the fact that the attractive sectors (accounting, IT services, property management, call centres, insurance brokerage) already have platforms with $100M to $2B behind them.",
+  "fields": [
+   [
+    "Who pays & why",
+    "The service firm's existing clients."
+   ],
+   [
+    "Why 2027",
+    "No dated catalyst. Lenders will now finance the model, which is new."
+   ],
+   [
+    "Who is already there",
+    "General Catalyst (about $1.5B committed across ten sectors), Thrive Holdings (about $2B raised), Long Lake, Dwelly, Crescendo, Titan, Shield. Small-cheque examples: Fura in freight brokerage (about $7M equity, seven deals), Zero RFI in engineering drafting ($13.8M)."
+   ],
+   [
+    "Evidence quality",
+    "Sector counts, margins and multiples were mostly not found; the sectors that look open (medical billing, title, staffing) look open because nothing was found, which is not the same as nothing being there."
+   ],
+   [
+    "Key risks",
+    "Every before-and-after number is self-reported and several are targets. Listed outsourcers that adopted AI still trade at 5–23× earnings and one large one still earns about a 10% margin. Classic roll-ups mostly fail on integration. Clients may demand the savings.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 20,
+  "title": "Authorization for Agent Tool Calls",
+  "sub": "Policy on what an agent may do, across vendors",
+  "scores": [
+   2,
+   4,
+   2,
+   2,
+   2
+  ],
+  "tags": [
+   "About 40 AI-security acquisitions in the first three quarters of 2026"
+  ],
+  "what": "A control that decides whether each action an agent proposes is acceptable given what it is trying to do and what data is involved, across tools from different vendors.",
+  "why": "Real incidents and real budgets, but the field is funded and being absorbed. The realistic outcome is an acquisition, not an independent company.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Security leaders, from existing security budgets."
+   ],
+   [
+    "Why 2027",
+    "No mandate: the OWASP and NIST work is voluntary."
+   ],
+   [
+    "Who is already there",
+    "Zenity ($180M raised), Oasis ($195M), Noma (about $132M), several gateway startups; Microsoft, Okta, AWS and Cloudflare ship their own; OpenAI and Anthropic have bought tooling."
+   ],
+   [
+    "Evidence quality",
+    "Several acquisition prices are reported, not confirmed. No budget survey was found."
+   ],
+   [
+    "Key risks",
+    "Platform controls improve every quarter. The least-served gap, actions that are individually allowed but harmful together, is also the hardest to build.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 21,
+  "title": "Insurance and Warranties for Agent Output",
+  "sub": "Standing behind an agent's mistakes",
+  "scores": [
+   3,
+   2,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "Insurers began excluding generative AI from general liability in Jan 2026"
+  ],
+  "what": "Underwriting the errors of AI agents, or certifying agents so that insurers will, so that a vendor can offer a guarantee it could not fund itself.",
+  "why": "The gap is real: standard exclusions are spreading and AI lawsuits rose 137% in a year. But no provider discloses a policy count, premium volume or paid claim, so the market is still pilots.",
+  "fields": [
+   [
+    "Who pays & why",
+    "AI vendors that want to offer guarantees, and enterprises whose existing cover now excludes AI."
+   ],
+   [
+    "Why 2027",
+    "Exclusion forms became available in January 2026 and had been filed thousands of times by mid-year; no court has yet interpreted one."
+   ],
+   [
+    "Who is already there",
+    "Armilla (through Lloyd's, up to $25M per insured), Munich Re (since 2018), AIUC (two named certifications), Testudo."
+   ],
+   [
+    "Evidence quality",
+    "Capacity and exclusion filings were read at source; volumes are simply not published."
+   ],
+   [
+    "Key risks",
+    "Losses are correlated, because many agents run on the same few models. Outcome pricing already gives buyers a partial guarantee without insurance.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 22,
+  "title": "Portal Work, Per Completed Transaction",
+  "sub": "Agents for vendor and payer websites that have no interface",
+  "scores": [
+   2,
+   5,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "Outsourced back-office work: about $300B a year"
+  ],
+  "what": "Agents that complete a specific transaction through websites and legacy screens that offer no programmatic access: an insurance eligibility check, a referral, a freight booking, a carrier claim. <strong>Sold per completed transaction in one vertical.</strong>",
+  "why": "The general-purpose layer is worth almost nothing: screen-driving is a standard feature from three model vendors, Microsoft bundles it, and a browser task costs under a cent. What remains is knowing one vertical's portals and being accountable for the result.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Operations teams that today use outsourcers or their own clerks."
+   ],
+   [
+    "Why 2027",
+    "No dated catalyst. Benchmark scores for screen-driving agents passed the human baseline during 2026."
+   ],
+   [
+    "Who is already there",
+    "Tennr ($101M round, health referrals), Skyvern, Sola, Magical, Maisa; UiPath (still growing 12% a year) and Automation Anywhere."
+   ],
+   [
+    "Evidence quality",
+    "Benchmark figures are from an aggregator. Vertical demand is inferred from where vendors aim."
+   ],
+   [
+    "Key risks",
+    "Delivery is services-heavy. Portals block automated access. The automation incumbents own orchestration.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 23,
+  "title": "Verified Legacy Code Migration",
+  "sub": "Old systems rewritten, paid on proof of equivalence",
+  "scores": [
+   2,
+   5,
+   3,
+   2,
+   1
+  ],
+  "tags": [
+   "AWS offers mainframe transformation free"
+  ],
+  "what": "Rewriting mainframe and legacy code and being paid only when the new code is shown to behave the same as the old.",
+  "why": "The one place genuine outcome pricing was found in engineering. But AWS gives the transformation away and Cognition, at a $48B valuation, sells migrations with a guarantee.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Large enterprises, from consultancy budgets."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Mechanical Orchard (bills on accepted equivalence), AWS Transform, Cognition, IBM, Moderne."
+   ],
+   [
+    "Evidence quality",
+    "Pricing pages read at source; results are vendor-reported."
+   ],
+   [
+    "Key risks",
+    "A cloud vendor that profits from the migrated workload can price the migration at zero. No vendor accepts liability for production damage.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 24,
+  "title": "Hardware Design Agents",
+  "sub": "Circuit boards, CAD and simulation set-up",
+  "scores": [
+   1,
+   4,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "No model vendor or cloud bundle found"
+  ],
+  "what": "Agents that produce a finished physical-engineering artefact: a routed circuit board, a manufacturable CAD model, a configured simulation.",
+  "why": "The most open engineering area found: no bundle from a cloud or model vendor, and the one product examined still has clear limits. The evidence is thin, because most of the candidate companies were not researched.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Hardware engineering teams, from contractor and tool budgets."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Quilter (board layout; one job cut from 428 quoted hours to 38.5 of clean-up, vendor-reported); chip-design startups are far better funded (ChipAgents $134M, Ricursive $300M) and face Synopsys's own agents."
+   ],
+   [
+    "Evidence quality",
+    "Weak. Treat as a lead to investigate, not a finding."
+   ],
+   [
+    "Key risks",
+    "Small market per discipline; the design-tool incumbents can follow; physical errors are expensive.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 25,
+  "title": "AI Site-Reliability Agents",
+  "sub": "Investigating production incidents",
+  "scores": [
+   1,
+   4,
+   2,
+   1,
+   1
+  ],
+  "tags": [
+   "Two startups at $1B valuations; the incumbent charges about $2.50 an investigation"
+  ],
+  "what": "Agents that diagnose software outages.",
+  "why": "Closed. Two entrants raised over $120M each in 2026 and the monitoring incumbent prices an investigation at a few dollars.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Engineering organisations."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Resolve AI ($125M at $1B), Traversal ($120M at $1B), Datadog."
+   ],
+   [
+    "Evidence quality",
+    "Funding and prices read at source."
+   ],
+   [
+    "Key risks",
+    "The monitoring vendor owns the data.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 26,
+  "title": "Procurement Operations Agents",
+  "sub": "Purchase orders, supplier follow-up, intake",
+  "scores": [
+   1,
+   5,
+   3,
+   2,
+   2
+  ],
+  "tags": [
+   "Four rounds of $30M to $150M in 2026"
+  ],
+  "what": "Agents that do the routine work of a purchasing department.",
+  "why": "Demand is proven, but the funded players are converging on full suites. The version first proposed here, negotiation paid on shared savings, has almost no recent evidence: the only such price found dates from 2021.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Procurement leaders; one manufacturer reportedly automated three quarters of its outsourced procurement in six months."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Lio ($30M), Didero ($30M), Pivot ($40M), Levelpath ($55M), Pactum ($54M, negotiation); SAP Ariba, Coupa, Oracle."
+   ],
+   [
+    "Evidence quality",
+    "Many named companies were not researched."
+   ],
+   [
+    "Key risks",
+    "Suite vendors; no independent evidence of savings.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 27,
+  "title": "Visibility in AI Answers, for Merchants",
+  "sub": "Being found and correctly described by assistants",
+  "scores": [
+   3,
+   4,
+   2,
+   2,
+   3
+  ],
+  "tags": [
+   "Profound: $180M at $1.8B, Sep 2026"
+  ],
+  "what": "Tools that show a brand how AI assistants describe and recommend its products, and fix the product data they read.",
+  "why": "Corrects the first guess here, which wrote off everything around agent commerce. Assistant-referred visits to US retail sites are growing several-fold and convert better than other traffic, and a third of product pages cannot be read properly by AI. One company has already reached a $1.8B valuation.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Marketing and e-commerce teams."
+   ],
+   [
+    "Why 2027",
+    "Holiday 2026 traffic data will show whether the growth holds."
+   ],
+   [
+    "Who is already there",
+    "Profound, with several smaller rivals whose funding was not verified; feed providers chosen by Amazon."
+   ],
+   [
+    "Evidence quality",
+    "Traffic figures are Adobe's; no absolute share of sales was found."
+   ],
+   [
+    "Key risks",
+    "Revenue is undisclosed everywhere. The assistants can change how they read the web at any time.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 28,
+  "title": "Agent Wallets and Checkout",
+  "sub": "Payments infrastructure for purchases made by agents",
+  "scores": [
+   2,
+   2,
+   1,
+   1,
+   1
+  ],
+  "tags": [
+   "OpenAI scaled back in-chat checkout in Mar 2026"
+  ],
+  "what": "Wallets, mandates and checkout so that an agent can pay.",
+  "why": "Closed for a startup. Each large platform owns a protocol, the first mover retreated after a few dozen merchants, and no payment startup discloses volume.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Merchants and payment providers."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "OpenAI with Stripe, Google, Amazon, Meta, Shopify, the card networks."
+   ],
+   [
+    "Evidence quality",
+    "Startup funding figures are from memory only."
+   ],
+   [
+    "Key risks",
+    "The platforms and networks set the standards.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 29,
+  "title": "Expert Data and Environments for AI Labs",
+  "sub": "Training material and test worlds sold to model developers",
+  "scores": [
+   2,
+   5,
+   2,
+   1,
+   2
+  ],
+  "tags": [
+   "Mercor: about $2B gross run rate, Jun 2026"
+  ],
+  "what": "Expert-labelled data, evaluations and simulated work environments, sold to the companies training models.",
+  "why": "Corrects the first guess here: it has produced several businesses above $500M in gross revenue. The problem for a 2027 entrant is arriving late, to four buyers who build in-house and can pause a vendor overnight.",
+  "fields": [
+   [
+    "Who pays & why",
+    "The handful of frontier labs."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Mercor, Surge, Handshake, micro1, Scale."
+   ],
+   [
+    "Evidence quality",
+    "Revenue figures come from press and third-party estimates."
+   ],
+   [
+    "Key risks",
+    "Revenue is gross (30–40% net). Buyer concentration is extreme; contractor lawsuits are pending.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 30,
+  "title": "Freight and Customs Operations Agents",
+  "sub": "Quotes, entry paperwork and follow-up for brokers and forwarders",
+  "scores": [
+   2,
+   5,
+   3,
+   4,
+   3
+  ],
+  "tags": [
+   "Rounds are still seed-sized"
+  ],
+  "what": "Agents that read shipment requests, produce quotes, prepare customs entries and chase consignees.",
+  "why": "Clerk payroll already pays for this work, the field is fragmented, and every round found was a seed. No dated catalyst.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Customs brokers, freight forwarders and shippers."
+   ],
+   [
+    "Why 2027",
+    "None verified."
+   ],
+   [
+    "Who is already there",
+    "Amari ($4.5M seed, 30+ brokers), Pedestal ($4.7M), Nexcade ($6M); logistics software vendors."
+   ],
+   [
+    "Evidence quality",
+    "Partly from search summaries."
+   ],
+   [
+    "Key risks",
+    "Thin-margin customers, many integrations, and licensed-broker liability.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 31,
+  "title": "Financial-Crime Investigation Agents",
+  "sub": "Know-your-customer and money-laundering casework for banks",
+  "scores": [
+   4,
+   5,
+   3,
+   2,
+   3
+  ],
+  "tags": [
+   "EU Anti-Money-Laundering Regulation applies 10 Jul 2027"
+  ],
+  "what": "Agents that work alerts and onboarding files and produce an auditable case file.",
+  "why": "One of the few new areas with a hard 2027 date. Banks already pay analysts and outsourcers for it. The seed field is crowded and bank sales are slow.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Banks and fintechs."
+   ],
+   [
+    "Why 2027",
+    "The EU's single anti-money-laundering rulebook applies from 10 July 2027."
+   ],
+   [
+    "Who is already there",
+    "Tangos ($20M seed), Spektr ($20M Series A), Variance ($21.5M), Sphinx ($7.1M); NICE Actimize, Unit21, LexisNexis."
+   ],
+   [
+    "Evidence quality",
+    "Funding read at source; the date is from the regulation."
+   ],
+   [
+    "Key risks",
+    "Model-risk sign-off; incumbents own the alert stream.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 32,
+  "title": "Drug-Safety and Regulatory Writing Agents",
+  "sub": "Adverse-event cases and submission documents for pharma",
+  "scores": [
+   2,
+   5,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "Only two small funded players found"
+  ],
+  "what": "Agents that process adverse-event reports and draft regulatory submissions.",
+  "why": "Scores high on paper: the work is already outsourced, few startups are funded, and validation is a barrier to followers. The evidence is the thinnest of the high scorers, taken from search summaries.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Pharmaceutical companies, which today pay contract research and outsourcing firms."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Graph AI ($13.3M), Peer AI ($12.1M); Veeva, IQVIA, Oracle."
+   ],
+   [
+    "Evidence quality",
+    "Weak: neither funding round was read at source."
+   ],
+   [
+    "Key risks",
+    "Validation burden and slow pharma procurement.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 33,
+  "title": "Mortgage Origination Agents",
+  "sub": "Documents, income calculation, clearing conditions",
+  "scores": [
+   1,
+   5,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "Vesta: $30M, Oct 2026, revenue up twelvefold"
+  ],
+  "what": "Agents that do a loan processor's work.",
+  "why": "Demand is proven, but the system that holds the loan file is positioned to own the agents, and volume follows interest rates.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Mortgage lenders."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Vesta ($85M raised), Balerion, Copperlane; ICE Mortgage Technology."
+   ],
+   [
+    "Evidence quality",
+    "Two of three rounds from search summaries."
+   ],
+   [
+    "Key risks",
+    "Cyclical volume; the loan system owns the file.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 34,
+  "title": "Accounting-Firm Agents",
+  "sub": "Returns and workpapers prepared for review",
+  "scores": [
+   1,
+   5,
+   3,
+   2,
+   3
+  ],
+  "tags": [
+   "Basis: $100M at $1.15B, Feb 2026"
+  ],
+  "what": "Agents that complete tax returns and audit workpapers for an accountant to review.",
+  "why": "The leader already serves about 30% of the 25 largest firms, and roll-ups are buying the firms themselves. Niches may remain in mid-sized firms.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Accounting firms short of staff."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Basis, Accrual ($75M); Thomson Reuters, Wolters Kluwer, Intuit."
+   ],
+   [
+    "Evidence quality",
+    "Funding read at source."
+   ],
+   [
+    "Key risks",
+    "The tax-software incumbents control filing.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 35,
+  "title": "Autonomous Penetration Testing",
+  "sub": "Continuous attack-and-report on live applications",
+  "scores": [
+   3,
+   4,
+   2,
+   2,
+   2
+  ],
+  "tags": [
+   "EU Cyber Resilience Act fully applies 11 Dec 2027"
+  ],
+  "what": "Agents that find and exploit vulnerabilities continuously.",
+  "why": "A dated rule and existing budgets, but model vendors are shipping security testing themselves.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Security teams, from testing and bug-bounty budgets."
+   ],
+   [
+    "Why 2027",
+    "The EU Cyber Resilience Act's main obligations apply from 11 December 2027."
+   ],
+   [
+    "Who is already there",
+    "RunSybil ($40M), XBOW, and two larger rounds seen only in summaries."
+   ],
+   [
+    "Evidence quality",
+    "Mixed."
+   ],
+   [
+    "Key risks",
+    "Model vendors ship it as a feature.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 36,
+  "title": "Autonomous Security Operations",
+  "sub": "Investigating security alerts end to end",
+  "scores": [
+   1,
+   5,
+   2,
+   1,
+   2
+  ],
+  "tags": [
+   "Corma: $125M at $1B three months out of stealth"
+  ],
+  "what": "Agents that triage and investigate security alerts.",
+  "why": "Overfunded, and the security platforms own the data.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Security leaders."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Exaforce ($200M raised), Corma; CrowdStrike, Palo Alto, Microsoft."
+   ],
+   [
+    "Evidence quality",
+    "Read at source."
+   ],
+   [
+    "Key risks",
+    "The platforms own the telemetry.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 37,
+  "title": "Recruiting Agents",
+  "sub": "Sourcing, screening and interviewing",
+  "scores": [
+   2,
+   5,
+   2,
+   1,
+   2
+  ],
+  "tags": [
+   "About $4B invested in recruiting AI in 2026"
+  ],
+  "what": "Agents that find and screen candidates.",
+  "why": "Crowded, with at least four funded leaders, liability for bias, and applicants now using agents too.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Employers and staffing agencies."
+   ],
+   [
+    "Why 2027",
+    "EU high-risk rules for employment AI from Dec 2027."
+   ],
+   [
+    "Who is already there",
+    "Juicebox, Metaview, Jack & Jill, Paraform; Workday, LinkedIn."
+   ],
+   [
+    "Evidence quality",
+    "Crunchbase figures."
+   ],
+   [
+    "Key risks",
+    "Crowding and bias liability.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 38,
+  "title": "Personal Agents in Messaging",
+  "sub": "Errands, email and calendar by text",
+  "scores": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "tags": [
+   "Instinct: $1B round at $10B, Sep 2026"
+  ],
+  "what": "A personal assistant reached by text message.",
+  "why": "The lowest score on the page. One company is at a $10B valuation and Apple, Meta, OpenAI and Google own the channel.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Consumers, at $8–30 a month."
+   ],
+   [
+    "Why 2027",
+    "None."
+   ],
+   [
+    "Who is already there",
+    "Instinct, Town, Tab; the phone and assistant platforms."
+   ],
+   [
+    "Evidence quality",
+    "Read at source."
+   ],
+   [
+    "Key risks",
+    "The platforms own distribution.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 39,
+  "title": "Industrial Robotics",
+  "sub": "Welding, excavation, factory tasks",
+  "scores": [
+   3,
+   4,
+   4,
+   1,
+   4
+  ],
+  "tags": [
+   "Three rounds of $300M to $600M in autumn 2026"
+  ],
+  "what": "Physical agents for skilled industrial work.",
+  "why": "Outside the scope of software agents and very capital-intensive, but it is where the largest late-2026 rounds went.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Contractors and manufacturers short of skilled labour."
+   ],
+   [
+    "Why 2027",
+    "New US content rules are cited by investors; no date found."
+   ],
+   [
+    "Who is already there",
+    "Bedrock Robotics ($600M at $4.1B), Genesis AI ($500M), Path Robotics ($300M)."
+   ],
+   [
+    "Evidence quality",
+    "Read at source."
+   ],
+   [
+    "Key risks",
+    "Capital.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 40,
+  "title": "Provider Front Office",
+  "sub": "Scheduling, intake and patient outreach",
+  "scores": [
+   1,
+   4,
+   2,
+   2,
+   1
+  ],
+  "tags": [
+   "Spend up about fivefold to roughly $450M"
+  ],
+  "what": "Agents for a clinic's or hospital's front desk.",
+  "why": "Growing fast, but the records vendors took most of the last such category.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Health systems."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Suki and the records vendors."
+   ],
+   [
+    "Evidence quality",
+    "One secondary report."
+   ],
+   [
+    "Key risks",
+    "Bundling by the records vendor.",
+    1
+   ]
+  ]
+ },
+ {
+  "n": 41,
+  "title": "Software Built for Agents",
+  "sub": "Making a company's knowledge usable by agents",
+  "scores": [
+   1,
+   2,
+   2,
+   3,
+   1
+  ],
+  "tags": [
+   "Requested by Y Combinator in two 2026 batches"
+  ],
+  "what": "Tools that prepare documents and internal knowledge for agents to use.",
+  "why": "Investor interest without an existing payer, in the path of the model platforms.",
+  "fields": [
+   [
+    "Who pays & why",
+    "Engineering and IT, as new spend."
+   ],
+   [
+    "Why 2027",
+    "None found."
+   ],
+   [
+    "Who is already there",
+    "Unsiloed ($7.5M), LangChain, Glean, Microsoft."
+   ],
+   [
+    "Evidence quality",
+    "Partly secondary."
+   ],
+   [
+    "Key risks",
+    "Absorbed into model platforms.",
+    1
+   ]
+  ]
+ }
+]
