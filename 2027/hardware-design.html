@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="A founder-diligence deep dive: Hardware design agents." />
+<link rel="icon" href="data:," />
+<title>Hardware design agents · 2027 deep dive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="extra.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="dateline"><span><a href="index.html">← AI app startups to build in 2027</a></span><span>Deep dive · ranked 20 of 41</span><span>29 November 2026</span></div>
+        <h1>Hardware design agents: circuit boards are contested, simulation is taken, and mechanical CAD is open because nobody has made it work.</h1>
+    <p class="lede">The first pass called physical-engineering design the most open engineering area, on thin evidence. Looked at domain by domain, <strong>only mechanical CAD is lightly funded, and there no one has yet shown finished, manufacturable output.</strong></p>
+    <div class="verdict">
+      <h2>Verdict</h2>
+      <ul>
+        <li><strong>Circuit boards: contested.</strong> Four funded specialists have raised about $107M between them and hold defence and industrial pilots. All stop near 1,000 components, and none publishes sign-off on high-speed designs.</li>
+        <li><strong>Simulation: closed to contested.</strong> One company is valued at about $2.4B, the incumbents ship set-up agents, and model developers have started buying simulation startups.</li>
+        <li><strong>Mechanical CAD: open but unproven.</strong> The largest round found is $30M and the incumbents' agents slip to 2027. No independent evidence of usable output was found for anyone.</li>
+        <li><strong>General models are close behind.</strong> A frontier model driving standard design software routed 98% of a hard board for about $2,900 of usage, then failed timing checks.</li>
+        <li><strong>The score falls from 17 to 13.</strong></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="dd">
+  <section>
+    <div class="sec-head"><h2>The three domains</h2></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Domain</th><th>Who is there</th><th>What the incumbents ship</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Circuit boards</strong><br><span class="label">contested</span></td><td>Quilter ($25M Series B, Oct 2025; priced per project by pin count); Flux ($37M raised, browser design tool with an agent); Circuit Mind ($18.5M Series A, Oct 2026; Emerson, Schneider); Diode Computers (from $10,000 a design, plus fabrication); DeepPCB ($30 an hour of routing time); JITX (code-defined design; a defence customer; installs without network access)</td><td>Cadence: generative placement inside its board tool.</td></tr>
+        <tr><td><strong>Mechanical CAD</strong><br><span class="label">open, unproven</span></td><td>Backflip AI ($30M, aimed at 3D printing); Foundation EGI ($23M); Leo AI (about $9.7M; review and part reuse across seven CAD tools); Hestus ($7.4M; 2D sketching only so far); Adam ($4.1M; hobbyist users); Zoo (its own geometry kernel); CloudNC (machining toolpaths, "80% of the way")</td><td>Autodesk: agentic assistant previewed Sep 2026, rollout in 2027. PTC's advisor does not generate designs. Dassault's and Siemens's are question-answering assistants.</td></tr>
+        <tr><td><strong>Simulation</strong><br><span class="label">closed to contested</span></td><td>PhysicsX ($300M at about $2.4B, Jun 2026); Luminary (aerospace and automotive logos); Physical Superintelligence ($58M seed); BeyondMath ($18.5M); Monolith (CoreWeave agreed to buy it); Emmi AI (bought by Mistral)</td><td>SimScale's agent does clean-up, meshing, runs and the report. Ansys ships surrogate-model products.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small" style="margin-top:12px">The well-funded "hardware engineering" companies are not doing design. Nominal ($240M at $3B, Nov 2026) is a test-data platform; Flow Engineering ($50M at $750M) manages requirements.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What helps and what hurts</h2><span>For circuit boards, the best-evidenced of the three</span></div>
+    <div class="helps-hurts">
+      <div class="card helps"><h3>For</h3><ul>
+        <li><strong>Buyers accept a price per job.</strong> One vendor charges by unrouted pin count with no seats; another from $10,000 a design. Outsourced layout costs $1 to $10 a pin.</li>
+        <li><strong>There is one measured result on a board that worked.</strong> A design quoted at 428 hours took 38.5 hours of human clean-up, and all ten boards built from it booted. <span class="label">vendor-reported</span></li>
+        <li><strong>The specialists leave the hard boards alone.</strong> Their limits sit near 1,000 components, with length matching and radio-frequency work unfinished.</li>
+        <li><strong>Defence buys first and wants it on its own machines.</strong> Export rules treat a hosted agent that must read the design differently from encrypted storage, which favours self-hosted products.</li>
+      </ul></div>
+      <div class="card hurts"><h3>Against</h3><ul>
+        <li><strong>The same vendor's result shows the gap.</strong> A fabrication review of that board raised 58 findings, ten on physical design, including traces narrower than the minimum and impedance off target.</li>
+        <li><strong>A general model nearly matches the specialists</strong> on routing, and what it lacks, physics checking, is a narrowing gap.</li>
+        <li><strong>The seat base is small.</strong> About 600,000 mechanical and electrical engineers in the United States.</li>
+        <li><strong>Every tool plugs into the incumbents' file formats,</strong> and the incumbents are opening their products to outside agents.</li>
+        <li><strong>Vendors disclaim the result.</strong> Each says a professional must review before relying on the output.</li>
+        <li><strong>No customer-named, independently verified production result exists.</strong></li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What survives</h2></div>
+    <p><strong>Verification, not generation.</strong> The published failures are all of one kind: a design that routes but breaks a physical rule. A product that checks an AI-produced or human-produced board for timing, impedance and manufacturability, and stands behind the check, sells to the same buyers and to the generators' customers, and gets better as generation gets cheaper.</p>
+    <p><strong>The complex boards the specialists exclude,</strong> delivered as a service on the customer's own infrastructure for defence and aerospace. It needs cleared engineers and is the service-firm version of the idea.</p>
+    <p><strong>Mechanical CAD stays a research bet.</strong> It is open because finished output has not been shown, and a third of studies in an adjacent field were found to overstate machine-learning results against weak baselines, which is a caution about the whole area.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Notes on evidence</h2></div>
+    <ul>
+      <li>Search capacity ran out after seven queries. Roughly half the candidate companies were not looked up, so each domain is at least as crowded as shown.</li>
+      <li>The board results, including the unflattering fabrication review and the general-model comparison, are published by one vendor about its own product and a rival approach. They are useful because they are specific, not because they are independent.</li>
+      <li>Not found: the size of the CAD market, contract rates for CAD and simulation work, and dollar prices for per-project board routing.</li>
+      <li>One incumbent's agents were described in the earlier round as shipped; they were announced in September 2026 with availability planned for the end of the year.</li>
+    </ul>
+    <ul class="sources">
+      <li>Quilter pricing and limits: <a href="https://www.quilter.ai/pricing">quilter.ai</a>; fabrication review of its reference board: <a href="https://www.quilter.ai/blog/ai-designed-motherboard-dfm-dfa-lessons">quilter.ai</a>; outsourced layout costs: <a href="https://www.theregister.com/2024/02/15/quilters_ai_platform">theregister.com</a></li>
+      <li>Funding: <a href="https://siliconangle.com/2026/02/27/flux-nabs-37m-automate-printed-circuit-board-development-ai/">Flux</a> · <a href="https://thenextweb.com/news/circuit-mind-25m-funding-ai-circuit-board-design">Circuit Mind</a> · <a href="https://siliconangle.com/2024/12/19/ai-powered-3d-modeling-startup-backflip-closes-30m-round/">Backflip AI</a> · <a href="https://www.digitalengineering247.com/article/physicsx-raises-300m-">PhysicsX</a></li>
+      <li>Prices: <a href="https://deeppcb.com/pricing">DeepPCB</a> · <a href="https://diode.computer">Diode Computers</a> · <a href="https://www.jitx.com/pricing">JITX</a></li>
+      <li>Incumbents: <a href="https://www.engineering.com/au-2026-autodesks-ai-assistant-is-evolving/">Autodesk's assistant</a> · <a href="https://www.onshape.com/en/features/ai-advisor">Onshape's advisor</a> · <a href="https://www.simscale.com/product/engineering-ai/">SimScale's agent</a></li>
+      <li>Engineer counts and pay: <a href="https://www.bls.gov/ooh">bls.gov</a>; export rule on encrypted cloud storage: <a href="https://www.law.cornell.edu/cfr/text/22/120.54">law.cornell.edu</a></li>
+      <li>Weak baselines in machine-learning simulation papers: <a href="https://arxiv.org/abs/2407.07218">arxiv.org</a></li>
+    </ul>
+  </section>
+  </div>
+
+
+<footer>Revised 29 November 2026. Market figures are as published by their sources and are labelled where they are modelled, company-reported or could not be traced; private-company revenue and valuations are unaudited. Nothing here is investment advice. <a href="../">haixun.github.io</a></footer>
+</div>
+
+</body>
+</html>

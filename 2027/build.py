@@ -42,6 +42,15 @@ DEEP = [  # (idea number, file, card title, one-line verdict)
     (4, "prior-auth-and-denials.html", "Healthcare prior-authorization and denial agent", ""),
     (9, "medicaid-renewals.html", "Medicaid renewals and benefits verification", ""),
     (2, "small-firm-legal.html", "Legal operations for small and mid-sized firms", ""),
+    (15, "research-credit-documentation.html", "Research tax-credit documentation", ""),
+    (19, "run-the-service-firm.html", "Running a small service firm with agents", ""),
+    (32, "drug-safety-and-regulatory-writing.html", "Drug-safety and regulatory writing for pharma", ""),
+    (10, "construction-and-trades.html", "Construction and trades agents", ""),
+    (16, "commercial-property-tax-appeals.html", "Commercial property-tax appeals", ""),
+    (24, "hardware-design.html", "Hardware design agents", ""),
+    (30, "freight-and-customs.html", "Freight and customs operations", ""),
+    (31, "financial-crime-casework.html", "Financial-crime casework for banks", ""),
+    (3, "regulatory-change.html", "Regulatory-change compliance agent", ""),
 ]
 for i, (n, f, t, v) in enumerate(DEEP):
     meta = HERE / "content" / f.replace(".html", ".json")
@@ -119,16 +128,15 @@ def build_index():
     body = f'''
   <header class="hero">
     <div class="dateline"><span>Revised · {REVISED}</span><span>Domain · AI applications</span><span>{NIDEAS} ideas, scored on five criteria</span></div>
-    <h1>Forty-one AI agent startup ideas for 2027, scored. One survived a close look; a handful more have earned one.</h1>
-    <p class="lede">Fourteen original ideas, re-ranked after checking their numbers at source and examining three in depth, then twenty-seven more from a wider search. <strong>The pattern is consistent:</strong> whatever is general-purpose becomes a free feature, whoever holds the record takes the adjacent agent, and scores fall as evidence rises.</p>
+    <h1>Forty-one AI agent startup ideas for 2027, scored. Twelve were examined closely. One survived.</h1>
+    <p class="lede">Fourteen original ideas and twenty-seven more from a wider search, scored on five criteria, with a deep dive on each of the ten highest scorers and on two others that scored high at first. <strong>Every deep dive lowered its idea's score.</strong> The table below now mixes ideas that have been tested with ideas that have not, and the untested ones look better for that reason alone.</p>
 
     <div class="thesis">
       <h2>The answer first</h2>
-      <p><strong>The strongest idea is denial appeals for specialty medical practices, priced on what is recovered.</strong> Medicare Advantage plans overturn 80.7% of the prior-authorization denials that are appealed, and only 11.5% are appealed. Practices already pay a share of collections for billing work, and the federal rule that takes effect on 1 January 2027 automates authorization requests but not appeals. The original idea of automating the authorization itself does not hold: the practice's records system is starting to do that for nothing.</p>
-      <p><strong>Two other ideas looked better before they were examined.</strong> Medicaid renewals had a statutory date and almost no venture-funded rivals, and scored highest. In fact four vendors and a free federal tool already sell income verification to states, and the incoming Congress has pledged to delay or repeal the requirement. Legal AI for small firms rested on the claim that large-firm vendors leave that segment open; they do not, and Clio bundles AI for it at over $500M of recurring revenue.</p>
-      <p><strong>The first version's top pick is an engine, not a company.</strong> The EU AI Act dates are now law, but the high-risk list does not cover ordinary law-firm tools or most insurance lines, no logging standard has been published, and US rules for finance and legal AI are guidance. Four independent evaluation vendors were absorbed by larger platforms in eighteen months.</p>
-      <p><strong>The second round adds seven candidates worth a closer look:</strong> documentation for the US research tax credit, which a new IRS rule makes heavier on returns filed in 2027; running a small service firm with agents; drug-safety and regulatory writing for pharma; financial-crime casework for banks ahead of an EU rule on 10 July 2027; freight and customs operations; hardware design; and commercial property-tax appeals. <a href="#round2">What the second round found</a>.</p>
-      <p><strong>Read every score outside the deep dives as a ceiling.</strong> Each idea looked at closely lost points, and in the second round the highest scorers often have the thinnest evidence.</p>
+      <p><strong>The one idea that survived a close look is denial appeals for specialty medical practices, priced on what is recovered.</strong> Medicare Advantage plans overturn 80.7% of the prior-authorization denials that are appealed, and only 11.5% are appealed. Practices already pay a share of collections for billing work, and the federal rule that takes effect on 1 January 2027 automates authorization requests but not appeals.</p>
+      <p><strong>Second is running a small service firm with agents,</strong> on much weaker evidence: one self-reported precedent in freight brokerage, and a financing route that narrowed in October 2026. After that, customs work done with or as a licensed broker is the most promising of the rest.</p>
+      <p><strong>The other nine failed on the same three grounds.</strong> The opening was already filled (research-credit documentation, regulatory-change mapping, drug-safety writing, financial-crime casework, legal AI for small firms). The system of record took it (construction safety and phone agents, Medicaid verification). Or the law requires a licensed person, so the product is a firm and not an agent (commercial property-tax appeals, customs, legal).</p>
+      <p><strong>What this says about the method.</strong> A scorecard built from one research pass rewards ideas nobody has checked. In twelve deep dives the average idea lost about four points out of twenty-five, and "no funded competitor found" repeatedly turned out to mean "did not look hard enough". Treat the ranking below the deep dives as a list of things to check, not a list of things to build.</p>
       <div class="confidence">
         <span class="conf"><b>{counts.get("confirmed", 0)} of {len(CLAIMS)}</b> load-bearing claims confirmed at source</span>
         <span class="conf"><b>{counts.get("corrected", 0)}</b> corrected in this revision</span>
@@ -168,7 +176,7 @@ def build_index():
   </section>
 
   <section id="deep">
-    <div class="sec-head"><h2>Three deep dives</h2><span>Each one lowered the score of the idea it examined</span></div>
+    <div class="sec-head"><h2>{len(DEEP_BY)} deep dives</h2><span>The ten highest scorers as of the second round, plus two that scored high earlier. All twelve lost points</span></div>
     <div class="ddgrid">{dd_cards}</div>
   </section>
 

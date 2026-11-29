@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="A founder-diligence deep dive: Freight and customs operations." />
+<link rel="icon" href="data:," />
+<title>Freight and customs operations · 2027 deep dive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="extra.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="dateline"><span><a href="index.html">← AI app startups to build in 2027</a></span><span>Deep dive · ranked 10 of 41</span><span>29 November 2026</span></div>
+        <h1>Freight and customs: the open part is customs, and it requires a licence.</h1>
+    <p class="lede">The idea was agents for the office work of freight brokers, forwarders and customs brokers, rated open because the funding rounds found at first were small. Looked at segment by segment, <strong>truckload brokerage is closed, forwarding is contested, and customs is the best of the three but can only be done lawfully inside a licensed brokerage.</strong></p>
+    <div class="verdict">
+      <h2>Verdict</h2>
+      <ul>
+        <li><strong>Narrow to customs, and build it as or with a licensed broker.</strong> A US customs ruling of 16 January 2026 holds that software which reads documents to identify entry data, or classifies goods to the full tariff code, is doing "customs business". A tool is not a person; a licensed broker must make each decision.</li>
+        <li><strong>Demand is rising sharply.</strong> Formal and informal entry summaries went from 38.4 million in fiscal 2024 to 50.1 million in 2025 and 112.3 million in a partial 2026, after the exemption for low-value shipments ended.</li>
+        <li><strong>Truckload brokerage is not an opening.</strong> One startup is valued at $1.2B, three more have raised $50M to $110M, and the largest broker runs hundreds of its own agents.</li>
+        <li><strong>The score falls from 17 to 15.</strong> The field is more crowded than it looked and the forwarding software incumbent already ships agents to 17,000 customers.</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="dd">
+  <section>
+    <div class="sec-head"><h2>What helps and what hurts</h2><span>For the customs segment</span></div>
+    <div class="helps-hurts">
+      <div class="card helps"><h3>For</h3><ul>
+        <li><strong>Entry volume nearly tripled in two years.</strong> The low-value exemption was suspended for all countries on 29 August 2025 and indefinitely by rules of June 2026; statutory repeal follows on 1 July 2027. <span class="label">government</span></li>
+        <li><strong>Supply of brokers is fixed.</strong> About 14,454 people hold an active licence, the exam pass rate is reported at 10–20%, and the work must be done on US territory.</li>
+        <li><strong>The ruling keeps out unlicensed and offshore tools,</strong> which is most of the cheap competition.</li>
+        <li><strong>Funded rivals are small:</strong> $4.5M to about $8.6M each.</li>
+        <li><strong>Tariff changes keep classification work coming.</strong> New Section 301 tariffs of up to 35% on fourteen economies were proposed in November 2026.</li>
+      </ul></div>
+      <div class="card hurts"><h3>Against</h3><ul>
+        <li><strong>The licence caps automation.</strong> A broker must decide each entry and carries the liability, so the agent prepares and the person signs.</li>
+        <li><strong>Per-entry pricing may itself be a problem.</strong> The ruling notes that a fee tied to the broker's entry can breach the rule against sharing brokerage fees with unlicensed parties. This needs a customs lawyer before any pricing is set.</li>
+        <li><strong>Flexport sells a full AI customs suite</strong> and reports a 0.2% error rate after automated audit of every entry. <span class="label">company-reported</span></li>
+        <li><strong>The forwarding incumbent bundles agents.</strong> Six agentic features ship inside the system used by 17,000 forwarders, and it plans to charge separately for future ones.</li>
+        <li><strong>Much of the new volume is low-value informal entries,</strong> and tariff-refund work is one-off.</li>
+        <li><strong>Fees per entry were not found,</strong> so the unit economics are unknown.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Who is already there</h2></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Segment</th><th>Company</th><th>What it does</th><th>Funding or scale</th></tr></thead>
+      <tbody>
+        <tr><td rowspan="6"><strong>Truckload brokerage</strong><br><span class="label">closed</span></td><td>HappyRobot</td><td>Voice and operations agents</td><td>$150M at $1.2B, Aug 2026</td></tr>
+        <tr><td>Augment</td><td>Operations assistant for brokers and carriers</td><td>$85M Series A, Sep 2025, after a $25M seed</td></tr>
+        <tr><td>Pallet</td><td>Back-office agents</td><td>$27M Series B, May 2025</td></tr>
+        <tr><td>Vooma, Cargofy, Freight Hero, Overroute</td><td>Quoting, dispatch, managed back office, post-booking</td><td>$5M to $17M each</td></tr>
+        <tr><td>Alvys</td><td>Transport-management system with AI</td><td>$40M Series B, Sep 2025</td></tr>
+        <tr><td>C.H. Robinson, J.B. Hunt</td><td>Built in-house; C.H. Robinson reports shipments per person up over 40% since 2022</td><td>450 engineers at C.H. Robinson</td></tr>
+        <tr><td rowspan="4"><strong>Forwarding</strong><br><span class="label">contested</span></td><td>WiseTech (CargoWise)</td><td>Six agentic capabilities bundled since Dec 2025</td><td>17,000+ customers</td></tr>
+        <tr><td>Raft</td><td>Agents for forwarders and customs brokers</td><td>5M+ shipments a year claimed</td></tr>
+        <tr><td>Flexport</td><td>Agents that quote and book from email</td><td>Private</td></tr>
+        <tr><td>Nexcade, 5U AI, Freightmate, Pedestal</td><td>Agents for forwarders</td><td>$3M to $6M seeds</td></tr>
+        <tr><td rowspan="4"><strong>Customs</strong><br><span class="label">contested, best of three</span></td><td>Flexport Customs Suite</td><td>AI classification, audit of every entry, refund calculator</td><td>A licensed broker itself</td></tr>
+        <tr><td>Amari AI</td><td>AI for customs brokers</td><td>$4.5M seed, Feb 2026; 30+ brokerages</td></tr>
+        <tr><td>Gaia Dynamics, Caspian, Digicust</td><td>Classification, refunds and drawback, EU customs</td><td>About $2M to $9M each</td></tr>
+        <tr><td>C.H. Robinson</td><td>Document agents for customs, added Oct 2026</td><td>In-house; not classification or filing</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>The wedge</h2></div>
+    <p><strong>Product.</strong> An agent that prepares the whole entry for a licensed broker to approve: reads the commercial documents, proposes the classification with its reasoning and the rulings it relies on, applies the current tariff measures, assembles the entry, and audits it before filing. Every proposal carries its evidence so that the broker's review is quick and defensible.</p>
+    <p><strong>Two lawful shapes.</strong> Sell to licensed brokerages as software they supervise and are responsible for, priced so that the fee does not depend on the entry itself. Or hold the licence: employ brokers, be the brokerage, and charge importers per entry. The second is the service-firm route, with a licence as the barrier.</p>
+    <p><strong>First customer.</strong> Mid-sized brokerages swamped by the jump in entries, and importers newly exposed to formal entry on goods that used to arrive duty-free.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What would kill it</h2></div>
+    <div class="tablewrap"><table class="kill">
+      <thead><tr><th>Risk</th><th>How it would show up</th><th>What to check first</th></tr></thead>
+      <tbody>
+        <tr><td>The pricing is unlawful</td><td>A per-entry software fee is treated as sharing a broker's fee</td><td>An opinion from customs counsel on the January 2026 ruling before writing a price list</td></tr>
+        <tr><td>Brokers will not supervise a tool they did not build</td><td>Pilots stall at the broker's compliance officer</td><td>Whether Amari's thirty brokerages use it for classification or only for document handling</td></tr>
+        <tr><td>Flexport's suite is good enough</td><td>Importers move to Flexport as their broker</td><td>Its accuracy on a hard product category against a specialist broker</td></tr>
+        <tr><td>Fees per entry are too low</td><td>Informal entries dominate the new volume</td><td>Actual fees charged for formal and informal entries today, which were not found</td></tr>
+        <tr><td>Tariff policy reverses</td><td>Volume and complexity fall back</td><td>The statutory repeal date of 1 July 2027 suggests not, but refunds are already a one-off</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Notes on evidence</h2></div>
+    <ul>
+      <li>The customs ruling was read in full. It is internal advice about one foreign platform, not a regulation, and later rulings were not checked.</li>
+      <li>Search capacity ran out part-way. Most named competitors beyond those in the table were not looked up, and the forwarding and brokerage lists are incomplete.</li>
+      <li>Every automation figure is company-reported.</li>
+      <li>The fiscal 2026 entry count is a partial-year figure as updated in July 2026.</li>
+      <li>Not found: the number of freight brokers and forwarders, fees per entry or shipment, forwarder margins, and whether agents have been implicated in freight fraud.</li>
+    </ul>
+    <ul class="sources">
+      <li>US Customs and Border Protection, ruling HQ H350722 (16 Jan 2026): <a href="https://rulings.cbp.gov/api/getdoc/hq/2026/H350722.pdf">rulings.cbp.gov</a>; trade statistics: <a href="https://www.cbp.gov/newsroom/stats/trade">cbp.gov</a>; licensed brokers: <a href="https://www.cbp.gov/trade/programs-administration/customs-brokers/becoming-customs-broker">cbp.gov</a></li>
+      <li>End of the low-value exemption, interim final rule (24 Jun 2026): <a href="https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm">govinfo.gov</a></li>
+      <li>C.H. Robinson, earnings call and forwarding agents: <a href="https://www.fool.com/earnings/call-transcripts/2026/01/28/ch-robinson-chrw-q4-2025-earnings-transcript">fool.com</a> · <a href="https://www.chrobinson.com/en-us/about-us/newsroom/press-releases/2026/lean-ai-freight-forwarding-agents/">chrobinson.com</a></li>
+      <li>WiseTech's plan to charge for agents: <a href="https://theloadstar.com/wisetech-ai-charge-plan-raises-questions-over-cargowise-value-packs/">theloadstar.com</a>; Flexport customs suite: <a href="https://www.flexport.com/technology/customs-suite/">flexport.com</a>; Raft: <a href="https://raft.ai">raft.ai</a></li>
+      <li>Funding: <a href="https://techcrunch.com/2025/09/04/ai-logistics-startup-augment-from-deliverrs-founder-raises-massive-85m-series-a/">Augment</a> · <a href="https://techcrunch.com/2026/02/19/this-former-big-tech-engineers-are-using-ai-to-navigate-trumps-trade-chaos/">Amari AI</a> · <a href="https://www.freightwaves.com/news/alvys-raises-40m-to-automate-freight-ops-with-ai-precision">Alvys</a> · <a href="https://www.freightwaves.com/news/overroute-raises-5-5m-to-expand-ai-freight-execution-platform">Overroute</a></li>
+      <li>Broker bond enforcement: <a href="https://www.freightwaves.com/news/fmcsas-tighter-bond-enforcement-looms-over-freight-brokers-in-2026">freightwaves.com</a></li>
+    </ul>
+  </section>
+  </div>
+
+
+<footer>Revised 29 November 2026. Market figures are as published by their sources and are labelled where they are modelled, company-reported or could not be traced; private-company revenue and valuations are unaudited. Nothing here is investment advice. <a href="../">haixun.github.io</a></footer>
+</div>
+
+</body>
+</html>

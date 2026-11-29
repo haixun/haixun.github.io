@@ -4,17 +4,17 @@
   "title": "R&D Tax-Credit Documentation Agent",
   "sub": "Project-level evidence for a credit companies already claim",
   "scores": [
-   5,
    4,
-   3,
-   3,
-   3
+   4,
+   2,
+   1,
+   2
   ],
   "tags": [
    "IRS Form 6765 Section G: mandatory on returns filed in 2027"
   ],
   "what": "An agent that assembles the project-by-project record the US research credit now requires: which engineers worked on what, for how long, on which qualifying activity, tied to tickets, commits and payroll. <strong>Sold to the company or its accounting firm, priced per filing or as a share of the credit.</strong>",
-  "why": "The only recovery idea with a dated rule behind it. From tax years beginning after 2025 the IRS requires project-level detail, so the paperwork burden rises for every claimant at once on returns filed in 2027. Fees and funded entrants could not be found, so the scores for payer and openness are provisional.",
+  "why": "Lost five points in its deep dive. The rule is real and not delayed, but one company already sells this exact product to enterprise tax teams, small claimants are exempt and already served at 5% to 20% of the credit, and accountants are barred from charging a share.",
   "fields": [
    [
     "Who pays & why",
@@ -46,15 +46,15 @@
   "scores": [
    2,
    5,
-   3,
-   3,
-   4
+   2,
+   1,
+   3
   ],
   "tags": [
    "Ownwell: $50M Series B, Feb 2026, at a 25% contingency fee"
   ],
   "what": "An agent that checks every assessment in a commercial portfolio against comparable properties, files the appeal, and follows it through the county process, <strong>paid a share of the tax saved.</strong>",
-  "why": "The clearest proof that contingency recovery works as a product: the residential leader charges 25% of savings, reports an 86% success rate over a million appeals, and nothing in the owner's software bundles it. The residential side is taken; the commercial side was not researched.",
+  "why": "Lost four points in its deep dive. Commercial owners already appeal at very high rates through retained firms, Illinois and Texas require a licensed representative, and the largest consultancy paid C$700M for a rival's practice.",
   "fields": [
    [
     "Who pays & why",
@@ -166,15 +166,15 @@
   "scores": [
    2,
    5,
+   2,
    3,
-   3,
-   5
+   4
   ],
   "tags": [
    "Long Lake: 40 acquisitions, including a $6.3B take-private in Sep 2026"
   ],
   "what": "Instead of selling software to a freight broker, a medical billing company or a title agency, buy or start one and run it with agents. <strong>The customer pays for the service as before; the margin is the product.</strong>",
-  "why": "Scores well because the buyer already pays and nobody can bundle a firm. It is held back by capital, by evidence that is entirely self-reported, and by the fact that the attractive sectors (accounting, IT services, property management, call centres, insurance brokerage) already have platforms with $100M to $2B behind them.",
+  "why": "Lost two points in its deep dive and still ranks second. Only freight brokerage has a precedent at founder scale, and its figures conflict. Since October 2026 government-backed loans ignore projected earnings, so the purchase must pay for itself unimproved; and the agents that would create the edge are sold to every competitor.",
   "fields": [
    [
     "Who pays & why",
@@ -366,15 +366,15 @@
   "scores": [
    1,
    4,
-   4,
-   4,
-   4
+   3,
+   2,
+   3
   ],
   "tags": [
    "No model vendor or cloud bundle found"
   ],
   "what": "Agents that produce a finished physical-engineering artefact: a routed circuit board, a manufacturable CAD model, a configured simulation.",
-  "why": "The most open engineering area found: no bundle from a cloud or model vendor, and the one product examined still has clear limits. The evidence is thin, because most of the candidate companies were not researched.",
+  "why": "Lost four points in its deep dive. Circuit boards are contested by four funded specialists, simulation is taken, and mechanical CAD is open only because nobody has shown manufacturable output. A general model already routes 98% of a hard board.",
   "fields": [
    [
     "Who pays & why",
@@ -604,17 +604,17 @@
   "title": "Freight and Customs Operations Agents",
   "sub": "Quotes, entry paperwork and follow-up for brokers and forwarders",
   "scores": [
-   2,
+   3,
    5,
    3,
-   4,
-   3
+   2,
+   2
   ],
   "tags": [
    "Rounds are still seed-sized"
   ],
   "what": "Agents that read shipment requests, produce quotes, prepare customs entries and chase consignees.",
-  "why": "Clerk payroll already pays for this work, the field is fragmented, and every round found was a seed. No dated catalyst.",
+  "why": "Lost two points in its deep dive. Truckload brokerage is closed and forwarding contested. Customs is the best segment, with entries nearly tripling in two years, but a January 2026 ruling makes AI classification and entry preparation licensed customs business.",
   "fields": [
    [
     "Who pays & why",
@@ -646,15 +646,15 @@
   "scores": [
    4,
    5,
-   3,
    2,
-   3
+   1,
+   2
   ],
   "tags": [
    "EU Anti-Money-Laundering Regulation applies 10 Jul 2027"
   ],
   "what": "Agents that work alerts and onboarding files and produce an auditable case file.",
-  "why": "One of the few new areas with a hard 2027 date. Banks already pay analysts and outsourcers for it. The seed field is crowded and bank sales are slow.",
+  "why": "Lost three points in its deep dive. The date holds, but at least nine AI-native rivals raised money in 2026, incumbents ship agents to hundreds of institutions, and EU law requires meaningful human intervention on key decisions.",
   "fields": [
    [
     "Who pays & why",
@@ -686,15 +686,15 @@
   "scores": [
    2,
    5,
-   4,
-   4,
-   3
+   3,
+   1,
+   2
   ],
   "tags": [
    "Only two small funded players found"
   ],
   "what": "Agents that process adverse-event reports and draft regulatory submissions.",
-  "why": "Scores high on paper: the work is already outsourced, few startups are funded, and validation is a barrier to followers. The evidence is the thinnest of the high scorers, taken from search summaries.",
+  "why": "Lost five points in its deep dive. The first pass found two startups; there are at least ten funded AI vendors in regulatory writing, large pharma companies build their own, the safety-database vendors ship agents inside the system of record, and case volume is flat.",
   "fields": [
    [
     "Who pays & why",
