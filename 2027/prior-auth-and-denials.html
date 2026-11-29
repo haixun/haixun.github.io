@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="A founder-diligence deep dive: Healthcare prior-authorization and denial agent." />
+<link rel="icon" href="data:," />
+<title>Healthcare prior-authorization and denial agent · 2027 deep dive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="extra.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="dateline"><span><a href="index.html">← AI app startups to build in 2027</a></span><span>Deep dive · ranked 1 of 14</span><span>28 November 2026</span></div>
+        <h1>Healthcare denials: build the appeal, not the prior-authorization form.</h1>
+    <p class="lede">The idea as first written was an agent that does prior authorization and denial appeals end to end for independent practices. The research splits it in two. <strong>Submitting authorizations is turning into a free feature of the practice's records system. Fighting denials is not, and that is where the money is.</strong></p>
+    <div class="verdict">
+      <h2>Verdict</h2>
+      <ul>
+        <li><strong>Worth pursuing, narrowed.</strong> Drop authorization submission as the product. Lead with denial appeals and underpayment recovery, priced as a share of what is recovered.</li>
+        <li><strong>The opening is measurable.</strong> In Medicare Advantage in 2024, plans overturned 80.7% of the prior-authorization denials that were appealed, and only 11.5% were appealed at all.</li>
+        <li><strong>The main risk is the practice's own software.</strong> athenahealth already bundles authorization tools and reports denial improvements for the same small practices; anything it can do from inside the record, it will.</li>
+        <li><strong>The customer base is shrinking.</strong> 42.2% of US physicians were in private practice in 2024, down from 60.1% in 2012. Specialty groups and the billing companies that serve them are a better first buyer than solo practices.</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="dd">
+  <section>
+    <div class="sec-head"><h2>What helps and what hurts</h2></div>
+    <div class="helps-hurts">
+      <div class="card helps"><h3>For</h3><ul>
+        <li><strong>Appeals win, and few are filed.</strong> Medicare Advantage: 52.8M authorization requests in 2024, 7.7% denied, 11.5% of denials appealed, 80.7% of appeals overturned. On the ACA marketplace fewer than 1% of denied claims are appealed. <span class="label">government data via KFF</span></li>
+        <li><strong>Each denial is expensive to fight by hand.</strong> $57.23 to rework a denied claim in 2023, up from $43.84; about 70% of commercial denials are eventually overturned. <span class="label">Premier survey</span></li>
+        <li><strong>The 2027 rule does not reach appeals.</strong> The payer API due 1 January 2027 covers requirement lookup, submission and status. It does not cover appeals, drugs, or employer-funded commercial plans.</li>
+        <li><strong>Nobody discloses outcome pricing.</strong> Across some twenty-five vendors checked, none publishes a per-approval or share-of-recovery price. Practices already pay billing companies a share of collections, typically 5–8%. <span class="label">vendor-reported</span></li>
+        <li><strong>State law now constrains the other side.</strong> California, Washington, Iowa and Maryland restrict AI-only denials, with Utah and Georgia following in January 2027.</li>
+      </ul></div>
+      <div class="card hurts"><h3>Against</h3><ul>
+        <li><strong>Authorization submission is being given away.</strong> athenahealth and Humana ran about 35,000 electronic authorizations for 6,000+ providers in September 2026, over 70% with no staff input; eClinicalWorks shipped an authorization agent in October; seven records vendors signed CMS's acceleration pledge. <span class="label">vendor-reported / government</span></li>
+        <li><strong>The unit is small.</strong> A manual authorization costs a practice $12.88, a portal one $8.93. There is little room to charge per approval. <span class="label">CAQH Index 2024</span></li>
+        <li><strong>Volume is falling.</strong> Insurers say they have removed 11% of prior authorizations under their 2025 pledge. <span class="label">insurer-reported</span></li>
+        <li><strong>The buyer is consolidating.</strong> 77.6% of physicians were employed by hospitals or corporate owners in early 2024.</li>
+        <li><strong>Funded entrants are arriving in the small-practice segment:</strong> Silna Health, Sunlight AI, TriFetch, and Humata's new portal.</li>
+        <li><strong>Evidence that AI-written appeals win more often is anecdotal.</strong> Two health systems report gains of a few points; there is no controlled study.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Who is already there</h2><span>Funding as reported in press unless noted</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Company</th><th>What it does</th><th>Sells to</th><th>Latest funding</th></tr></thead>
+      <tbody>
+        <tr><td><strong>athenahealth</strong></td><td>Authorization management, voice agents placing 23,000 authorization calls a month, electronic authorization with Humana across 180,000 clinicians</td><td>Small and mid-sized practices</td><td>Incumbent records vendor</td></tr>
+        <tr><td><strong>Silna Health</strong></td><td>Authorization, benefits and eligibility</td><td>Small specialty practices (therapy, rehab)</td><td>$22M Series A, Mar 2025</td></tr>
+        <tr><td><strong>Sunlight AI</strong></td><td>Billing, operations and authorization suite</td><td>Independent physicians</td><td>$17.4M seed, Oct 2026</td></tr>
+        <tr><td><strong>TriFetch</strong></td><td>Calls, referrals, authorization</td><td>Specialty clinics</td><td>$1.9M pre-seed, Apr 2026</td></tr>
+        <tr><td><strong>Humata Health</strong></td><td>Authorization automation; standalone portal since Jun 2026</td><td>Health systems, now smaller practices</td><td>$25M Series A, Jun 2024</td></tr>
+        <tr><td><strong>Tennr</strong></td><td>Referral and document intake, authorization</td><td>Medical-equipment and specialty groups</td><td>$101M Series C, Jun 2025</td></tr>
+        <tr><td><strong>Latent</strong></td><td>Medication authorization</td><td>Health systems, specialty pharmacy</td><td>$80M Series A, Mar 2026</td></tr>
+        <tr><td><strong>Candid Health</strong></td><td>Billing platform</td><td>Tech-enabled and large groups</td><td>$120M Series D, Jul 2026</td></tr>
+        <tr><td><strong>Adonis</strong></td><td>Revenue-cycle and denial workflows</td><td>Provider groups</td><td>$40M Series C, Mar 2026</td></tr>
+        <tr><td><strong>Waystar</strong></td><td>Auto-drafted appeals; agentic authorization since Jan 2026</td><td>Hospitals and ambulatory</td><td>Public</td></tr>
+        <tr><td><strong>Smarter Technologies</strong></td><td>Revenue-cycle agents plus services</td><td>60+ health systems</td><td>Formed by New Mountain, May 2025</td></tr>
+        <tr><td><strong>Epic</strong></td><td>Real-time authorization checks, live at four systems</td><td>Health systems</td><td>Incumbent</td></tr>
+        <tr><td><strong>Cohere Health, Anterior</strong></td><td>Decisioning and clinical review for the payer</td><td>Health plans</td><td>$90M (May 2025); $40M (Feb 2026)</td></tr>
+        <tr><td><strong>Claimable, Counterforce Health</strong></td><td>Appeal letters filed by patients</td><td>Patients</td><td>$39.95 per appeal; grant-funded and free</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small" style="margin-top:12px">The pattern: money is concentrated on health systems, on the payer side, and on authorization. Appeals for small practices are served by the records vendor's bundle and by two consumer tools. No one found is selling small practices an appeal service priced on recovery.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>The wedge</h2></div>
+    <p><strong>Product.</strong> An agent that takes every denial and every underpaid claim for a practice, reads the payer's stated reason and the plan's policy, assembles the supporting evidence from the chart, drafts the appeal with each assertion tied to a page of the record, files it, and tracks it to payment. A person at the practice or its billing company approves each appeal before it goes.</p>
+    <p><strong>First customer.</strong> Not the solo practice. Start with specialty groups of 5 to 50 clinicians in fields with high-value, frequently denied services (orthopaedics, cardiology, oncology infusion, behavioural health), and with the independent billing companies that already serve hundreds of practices each and are paid a share of collections. A billing company is one sale, many practices, and an existing habit of contingency pricing.</p>
+    <p><strong>Price.</strong> A share of dollars recovered on claims the practice had written off or not appealed. Today's billing fee of 5–8% of all collections is the reference point; a higher share of a narrower base is the natural shape. This is an assumption to test, since no vendor publishes such a price.</p>
+    <p><strong>Why it compounds.</strong> Every appeal outcome, by payer, plan, service and denial reason, is a labelled example. After a few thousand, the system knows which denials are worth appealing and what evidence wins, which is the thing a records vendor's generic letter-writer does not have.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What would kill it</h2></div>
+    <div class="tablewrap"><table class="kill">
+      <thead><tr><th>Risk</th><th>How it would show up</th><th>What to check first</th></tr></thead>
+      <tbody>
+        <tr><td>The records vendor bundles appeals</td><td>athenahealth or eClinicalWorks ships appeal drafting and tracking inside the record at no charge</td><td>Whether their current tools file and follow appeals, or stop at flagging the denial</td></tr>
+        <tr><td>Unappealed denials are unappealed for a reason</td><td>The 88% not appealed are mostly low-value or correctly denied</td><td>Pull six months of denials from three practices and size the recoverable share by hand</td></tr>
+        <tr><td>Payers answer automation with friction</td><td>Appeal volumes rise, overturn rates fall, portals add barriers</td><td>Overturn rate on the first hundred filed appeals against the practice's own history</td></tr>
+        <tr><td>Integration cost per practice exceeds the recovery</td><td>Each records system and clearinghouse needs custom work</td><td>Start inside one records system's marketplace, or through one billing company's existing access</td></tr>
+        <tr><td>Liability</td><td>An appeal misstates the clinical record</td><td>Keep sign-off with a person; cite every assertion to the chart</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Ninety days to find out</h2></div>
+    <ol class="plan">
+      <li><b>Weeks 1–3</b>Interview fifteen billing-company owners and specialty practice managers. The question is not whether denials hurt but what happens to a denial today: who decides not to appeal, and why.</li>
+      <li><b>Weeks 2–6</b>Get de-identified denial files from three practices under a business-associate agreement. Measure, by hand, the share that was appealable and the dollars left behind. This number decides the business.</li>
+      <li><b>Weeks 5–10</b>Run appeals as a service for one billing company on contingency, with a person approving every letter. Track overturn rate and days to payment against their baseline.</li>
+      <li><b>Weeks 10–13</b>Decide. Continue if recovered dollars per practice per month clear the cost of serving it several times over, and if the records vendor's own tools did not already catch the same claims.</li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Notes on evidence</h2></div>
+    <ul>
+      <li>The Medicare Advantage figures are government data and concern prior-authorization denials, not all claim denials. Commercial and employer plans, the larger market, have no comparable public data.</li>
+      <li>Denial-rate figures from Kodiak and Premier are weighted towards hospitals. Small-practice rates were not found.</li>
+      <li>Every customer result from a vendor quoted here is vendor-reported. No independent study of AI-written appeals exists.</li>
+      <li>The count of independent practices was not found; roughly 250,000 is an inference from ownership surveys.</li>
+      <li>Not verified: Experian Health's products, the customer scale of Tennr and Infinitus, and whether Epic offers anything to small practices.</li>
+    </ul>
+    <ul class="sources">
+      <li>KFF, Medicare Advantage prior authorization determinations in 2024: <a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/">kff.org</a></li>
+      <li>KFF, claims denials and appeals in ACA marketplace plans in 2024: <a href="https://www.kff.org/private-insurance/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/">kff.org</a></li>
+      <li>Premier, claims adjudication costs: <a href="https://premierinc.com/newsroom/blog/claims-adjudication-costs-providers-25-7-billion">premierinc.com</a></li>
+      <li>CAQH Index 2024: <a href="https://www.caqh.org/hubfs/Index/2024%20Index%20Report/CAQH_IndexReport_2024_FINAL.pdf">caqh.org</a></li>
+      <li>AMA, share of physicians in private practice: <a href="https://www.ama-assn.org/practice-management/private-practices/smaller-share-doctors-private-practice-ever">ama-assn.org</a></li>
+      <li>CMS, Interoperability and Prior Authorization final rule: <a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f">cms.gov</a>; early adopters of electronic prior authorization: <a href="https://www.cms.gov/newsroom/press-releases/cms-announces-early-adopters-advance-solutions-electronic-prior-authorization-accelerating-momentum">cms.gov</a></li>
+      <li>Humana and athenahealth electronic prior authorization: <a href="https://www.fiercehealthcare.com/payers/humana-athenahealth-collaborate-expanded-electronic-prior-authorizations-nationwide">fiercehealthcare.com</a></li>
+      <li>Insurer pledge progress: <a href="https://www.fiercehealthcare.com/payers/insurers-have-eliminated-11-prior-authorizations-under-reform-pledge">fiercehealthcare.com</a></li>
+      <li>HFMA on AI and denials: <a href="https://www.hfma.org/revenue-cycle/denials-management/battle-of-the-bots-intensifies-over-denials/">hfma.org</a></li>
+      <li>Funding: <a href="https://www.businesswire.com/news/home/20250325542615/en">Silna</a> · <a href="https://hitconsultant.net/2026/10/19/sunlight-ai-launches-17m-seed-basis-set-ventures-operating-layer-independent-physicians/">Sunlight AI</a> · <a href="https://fortune.com/2025/06/18/tennr-health-tech-ai-patient-referral-ivp-a16z-lightspeed-iconiq-series-c/">Tennr</a> · <a href="https://medcitynews.com/2026/07/candid-health-snags-120m-for-ai-rcm-platform/">Candid Health</a> · <a href="https://www.businesswire.com/news/home/20260330515802/en/Latent-Raises-$80M-to-Close-the-Gap-Between-Diagnosis-and-Treatment">Latent</a></li>
+    </ul>
+  </section>
+  </div>
+
+
+<footer>Revised 28 November 2026. Market figures are as published by their sources and are labelled where they are modelled, company-reported or could not be traced; private-company revenue and valuations are unaudited. Nothing here is investment advice. <a href="../">haixun.github.io</a></footer>
+</div>
+
+</body>
+</html>
