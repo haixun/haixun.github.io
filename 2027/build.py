@@ -51,6 +51,7 @@ DEEP = [  # (idea number, file, card title, one-line verdict)
     (30, "freight-and-customs.html", "Freight and customs operations", ""),
     (31, "financial-crime-casework.html", "Financial-crime casework for banks", ""),
     (3, "regulatory-change.html", "Regulatory-change compliance agent", ""),
+    (21, "what-every-agent-pays-for.html", "The service every agent pays for", ""),
 ]
 for i, (n, f, t, v) in enumerate(DEEP):
     meta = HERE / "content" / f.replace(".html", ".json")
@@ -128,15 +129,16 @@ def build_index():
     body = f'''
   <header class="hero">
     <div class="dateline"><span>Revised · {REVISED}</span><span>Domain · AI applications</span><span>{NIDEAS} ideas, scored on five criteria</span></div>
-    <h1>Forty-one AI agent startup ideas for 2027, scored. Twelve were examined closely. One survived.</h1>
-    <p class="lede">Fourteen original ideas and twenty-seven more from a wider search, scored on five criteria, with a deep dive on each of the ten highest scorers and on two others that scored high at first. <strong>Every deep dive lowered its idea's score.</strong> The table below now mixes ideas that have been tested with ideas that have not, and the untested ones look better for that reason alone.</p>
+    <h1>Forty-one AI agent startup ideas for 2027, scored. Thirteen were examined closely. One survived.</h1>
+    <p class="lede">Fourteen original ideas and twenty-seven more from a wider search, scored on five criteria, with a deep dive on each of the ten highest scorers and on three others. <strong>Every deep dive lowered its idea's score.</strong> The table below now mixes ideas that have been tested with ideas that have not, and the untested ones look better for that reason alone.</p>
 
     <div class="thesis">
       <h2>The answer first</h2>
       <p><strong>The one idea that survived a close look is denial appeals for specialty medical practices, priced on what is recovered.</strong> Medicare Advantage plans overturn 80.7% of the prior-authorization denials that are appealed, and only 11.5% are appealed. Practices already pay a share of collections for billing work, and the federal rule that takes effect on 1 January 2027 automates authorization requests but not appeals.</p>
       <p><strong>Second is running a small service firm with agents,</strong> on much weaker evidence: one self-reported precedent in freight brokerage, and a financing route that narrowed in October 2026. After that, customs work done with or as a licensed broker is the most promising of the rest.</p>
       <p><strong>The other nine failed on the same three grounds.</strong> The opening was already filled (research-credit documentation, regulatory-change mapping, drug-safety writing, financial-crime casework, legal AI for small firms). The system of record took it (construction safety and phone agents, Medicaid verification). Or the law requires a licensed person, so the product is a firm and not an agent (commercial property-tax appeals, customs, legal).</p>
-      <p><strong>What this says about the method.</strong> A scorecard built from one research pass rewards ideas nobody has checked. In twelve deep dives the average idea lost about four points out of twenty-five, and "no funded competitor found" repeatedly turned out to mean "did not look hard enough". Treat the ranking below the deep dives as a list of things to check, not a list of things to build.</p>
+      <p><strong>And the service every agent will pay for is not trust, yet.</strong> Measured today it is model inference, a computer to run in, and information. Nothing requires an agent to be insured or bonded, identity and records are given away by the parties already in the transaction, and a rented human signature is the pattern regulators punish. <a href="what-every-agent-pays-for.html">The research behind that</a>.</p>
+      <p><strong>What this says about the method.</strong> A scorecard built from one research pass rewards ideas nobody has checked. In thirteen deep dives the average idea lost three to four points out of twenty-five, and "no funded competitor found" repeatedly turned out to mean "did not look hard enough". Treat the ranking below the deep dives as a list of things to check, not a list of things to build.</p>
       <div class="confidence">
         <span class="conf"><b>{counts.get("confirmed", 0)} of {len(CLAIMS)}</b> load-bearing claims confirmed at source</span>
         <span class="conf"><b>{counts.get("corrected", 0)}</b> corrected in this revision</span>
@@ -176,7 +178,7 @@ def build_index():
   </section>
 
   <section id="deep">
-    <div class="sec-head"><h2>{len(DEEP_BY)} deep dives</h2><span>The ten highest scorers as of the second round, plus two that scored high earlier. All twelve lost points</span></div>
+    <div class="sec-head"><h2>{len(DEEP_BY)} deep dives</h2><span>The ten highest scorers as of the second round, plus three others. All thirteen lost points</span></div>
     <div class="ddgrid">{dd_cards}</div>
   </section>
 

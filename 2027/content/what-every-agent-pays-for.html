@@ -1,0 +1,118 @@
+    <h1>What will every agent pay for? Inference, a computer to run in, and fresh information. Not, so far, trust.</h1>
+    <p class="lede">The question was what service every AI agent will sign up and pay for. The answer first offered here was a trust bundle: a bond or insurance policy, a checkable track record, an independent record of what the agent did, and a human on call. <strong>Five lines of research tested it. Each of the four parts turned out to be either unrequired, given away by a party already in the transaction, or lawful only as a licensed firm.</strong></p>
+    <div class="verdict">
+      <h2>Verdict</h2>
+      <ul>
+        <li><strong>Measured today, agents pay for three things.</strong> Model inference, by a wide margin; a sandbox to execute code in; and search. Enterprise spend on model access ran about eight times the spend on all agent tooling in 2025.</li>
+        <li><strong>Nothing requires an agent to be bonded or insured.</strong> No statute, regulator, marketplace or card network was found that does. The law attributes an agent's acts to its user or deployer, so there is no separate liability for the agent to cover.</li>
+        <li><strong>Identity and the record are free.</strong> Card networks, the largest web-security provider and the cloud platforms each verify agents and keep the record as part of their own service.</li>
+        <li><strong>A rented human signature is the pattern regulators punish.</strong> Required review is growing by statute, but the duty sits with the deployer, and review that takes seconds is itself the violation.</li>
+        <li><strong>What survives is narrower and mostly taken:</strong> certification with insurance sold to agent vendors, and licensed firms of record. The idea's score falls from 15 to 13.</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="dd">
+  <section>
+    <div class="sec-head"><h2>What agents pay for now</h2><span>Revenue figures are mostly third-party estimates</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>What</th><th>How close to every agent</th><th>Scale in 2026</th><th>Who captures it</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Model inference</strong></td><td>Universal</td><td>About $12.5B of enterprise spend in 2025 against $1.5B for infrastructure and $0.75B for agent platforms; one lab reports 80% of its revenue as consumption</td><td>The labs and clouds</td></tr>
+        <tr><td><strong>A computer to run in</strong></td><td>Near-universal for coding agents, which are most agents: software development is 90% of downloads of agent tool servers</td><td>One sandbox provider at about $1B annualised, another at about $120M, up seven- to eightfold in a year</td><td>Independent companies, with a web-infrastructure giant bundling its own</td></tr>
+        <tr><td><strong>Search and retrieval</strong></td><td>Common; about 28% of tool sessions in one sample</td><td>One search provider at about $100M annualised, up from $14M; priced at $1 to $5 per thousand requests</td><td>Independents, though model vendors bundle search</td></tr>
+        <tr><td><strong>Voice</strong></td><td>Only voice agents</td><td>The leader at about $700M annualised</td><td>Independents</td></tr>
+        <tr><td><strong>A record of actions</strong></td><td>94% of teams with agents in production have observability</td><td>Revenue not found</td><td>Mostly bundled with frameworks and clouds</td></tr>
+        <tr><td><strong>Content behind a toll</strong></td><td>Not yet: paid by AI companies in bulk contracts, not by agents per request</td><td>Pay-per-crawl is still a closed beta with no disclosed price or revenue</td><td>The party in front of the websites</td></tr>
+        <tr><td><strong>Payments made by agents</strong></td><td>Negligible</td><td>Of $52.7M settled on the leading machine-payment protocol, an analysis attributes roughly $5,000 to $11,000 a month to genuine agent commerce</td><td>Payment processors and card networks</td></tr>
+        <tr><td><strong>Identity</strong></td><td>Needed everywhere</td><td>Free</td><td>Platforms, networks, open standards</td></tr>
+        <tr><td><strong>Trust and insurance</strong></td><td>A handful of vendors selling to enterprises</td><td>No premium or policy count disclosed by anyone</td><td>Undecided</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small" style="margin-top:12px">A layer stays paid when there is a mandate, a transfer of liability, a proprietary data network or a scarce resource. It goes free when it is an open standard that a platform can bundle at no marginal cost. Domain names stayed paid; web certificates went free.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>The four parts of the trust bundle, tested</h2></div>
+    <div class="tablewrap"><table class="kill">
+      <thead><tr><th>Part</th><th>What the research found</th><th>Who ends up with it</th></tr></thead>
+      <tbody>
+        <tr><td>A bond or insurance</td><td>No mandate exists. A tracker of 69 state bills found none requiring it; the EU withdrew its AI liability directive in October 2025. Visa's rules reportedly make the cardholder responsible for an agent's actions; a US appeals court reasoned that it is the user who accesses a site through an agent. Every bonding precedent examined was created by statute, and its profits went to incumbent insurers.</td><td>Vendors and deployers buy ordinary liability cover; incumbent insurers and their agents write it</td></tr>
+        <tr><td>A checkable track record</td><td>No cross-platform record of agent performance exists. The one open reputation registry at scale had 59% to 91% of reviewers showing coordinated fake behaviour, and a study judged it unusable as a trust signal. Nobody charges the relying party to look up an agent.</td><td>Card networks and the web-security layer, which hold the transactions and the disputes</td></tr>
+        <tr><td>An independent record of actions</td><td>No rule requires a third party to hold it. Even the US broker-dealer archiving rule lets an internal officer stand in. US evidence rules authenticate an owner's own logs by certification or hash. A card network and a search company open-sourced a tamper-resistant record of what a user authorised, bundled at no charge.</td><td>Whoever already processes the transaction</td></tr>
+        <tr><td>A human on call</td><td>Required review is growing: nine or more US states now require a licensed clinician on insurance denials, and Colorado grants a right to human review from 2027. But the duty is the deployer's. One insurer's doctors averaged 1.2 seconds a case; a Dutch appeals court called a ride-hailing firm's review "purely symbolic". No seller of rented licensed sign-off was found, and the developer tools for human approval have pivoted or closed.</td><td>The deployer's own staff, or a licensed firm of record</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What helps and what hurts</h2></div>
+    <div class="helps-hurts">
+      <div class="card helps"><h3>For the trust thesis</h3><ul>
+        <li><strong>A coverage gap is opening.</strong> Insurers are excluding generative AI from standard policies, the revised EU product-liability directive treats software as a product from 9 December 2026, and California bars the defence that the AI acted on its own.</li>
+        <li><strong>One large-company contract was found requiring AI-risk insurance from vendors,</strong> with limits often above $10M a claim. It was published by an insurer that sells the cover.</li>
+        <li><strong>Insurers are arriving.</strong> Two seed-stage entrants in 2026 and an established cyber insurer launching a policy for businesses deploying agents on 1 January 2027.</li>
+        <li><strong>Card networks require agents to be registered and verified</strong> before transacting, and a court enjoined an agent that used a shopping site without the site's permission.</li>
+        <li><strong>Disputes over agent purchases are unsettled.</strong> A payment processor says no liability shift exists yet; without a signed mandate the outcome is "a coin flip".</li>
+        <li><strong>Software plus a signing professional works at scale.</strong> Expert-reviewed tax returns are 53% of a $5.3B product line.</li>
+      </ul></div>
+      <div class="card hurts"><h3>Against</h3><ul>
+        <li><strong>Nine tenths of agent activity is coding,</strong> where nobody buys a bond.</li>
+        <li><strong>The pool is small.</strong> AI insurance premium is forecast at about $4.8B by 2032, a third of one percent of commercial insurance. Cyber insurance took about 27 years to reach $15B.</li>
+        <li><strong>Vendors do not stand behind agent actions.</strong> Liability is typically capped at fees, indemnities cover intellectual property only, and the guarantees on offer pay in credits measured by the vendor.</li>
+        <li><strong>One card company simply absorbs agent errors</strong> for its cardholders, which removes the need for the agent to post anything.</li>
+        <li><strong>The leading certifier writes the standard, audits against it and sells the insurance,</strong> and names six or seven certified vendors.</li>
+        <li><strong>Correlated failure is a stated worry.</strong> Reinsurers warn that a fault in a widely used model could trigger claims across sectors at once.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What survives</h2></div>
+    <p><strong>Certification with insurance, paid for by the agent vendor.</strong> This is the pattern of credit ratings and security audits: the party being rated pays, because its customers ask. It exists (one company has raised $55M and insured a voice-agent vendor for $50M through Lloyd's), it serves vendors selling to large enterprises, and it is not "every agent". A second entrant would need a reason to be trusted more than the first, and independence from the insurance sale is the obvious one.</p>
+    <p><strong>The licensed firm of record.</strong> Where a signature is required, the lawful seller is a firm that takes the engagement, carries the insurance, pays professionals for their time and can show authority to overrule the agent. Tax looks like the easiest first market: the signature is per return, the price is public, and demand is proven. This is the service-firm strategy again, arrived at from the other direction.</p>
+    <p><strong>The dispute gap in agent purchases.</strong> It is real, and it belongs to the card networks, which are already writing the rules and the record format.</p>
+    <p><strong>The honest answer to the question.</strong> What every agent pays for is compute and information, and those are infrastructure businesses already at scale and well funded. Trust becomes a universal purchase only if something forces it.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What would change the answer</h2></div>
+    <div class="tablewrap"><table class="kill">
+      <thead><tr><th>Trigger</th><th>What it would do</th><th>Status in November 2026</th></tr></thead>
+      <tbody>
+        <tr><td>A card-network rule tying a liability shift to a verifiable record of intent</td><td>Make a signed record a condition of doing agent commerce, as an earlier authentication standard did for online card payments</td><td>Not in place; one network's rules have had agent provisions since April 2026</td></tr>
+        <tr><td>A marketplace or network making cover a condition of registering an agent</td><td>Create the mandate that statute has not</td><td>Listing requirements are security reviews only</td></tr>
+        <tr><td>Enterprise contracts adopting AI-insurance clauses widely</td><td>Repeat how cyber cover spread: by contract, not law</td><td>One anonymised example; lawyers recommend it and report limited uptake</td></tr>
+        <tr><td>A regulator requiring unaffiliated custody of agent records</td><td>Create an archiving industry, as the broker-dealer rule did</td><td>None found; the EU logging standard is unpublished</td></tr>
+        <tr><td>A large loss, or a ruling that disbelieves an owner's own logs</td><td>Move willingness to pay from after the incident to before it</td><td>No paid AI claim has been disclosed, and no case decided on agent logs was found</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Notes on evidence</h2></div>
+    <ul>
+      <li>Most revenue figures are a research firm's estimates, not company disclosures. The spending ratio is one venture firm's model for 2025.</li>
+      <li>The card-network rule on cardholder responsibility was read in secondary sources; the rulebooks themselves were not opened.</li>
+      <li>The single contract requiring AI insurance is anonymised and published by a party with an interest in the conclusion.</li>
+      <li>The finding that no mandate exists is a finding of absence across the sources checked. Marketplace partner agreements, several regulators' positions and most insurance start-ups' details were not reached.</li>
+      <li>The share of agents that use web search is not measured by any source found; the figures above are shares of tool sessions and downloads.</li>
+      <li>The historical pattern of which layers stayed paid rests largely on background knowledge; only the domain-registry figures were checked.</li>
+    </ul>
+    <ul class="sources">
+      <li>Spending and cost structure: <a href="https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/">menlovc.com</a> · <a href="https://ramp.com/data/ai-index">ramp.com</a></li>
+      <li>What agent tools are used for: <a href="https://arxiv.org/abs/2603.23802">arxiv.org</a> · <a href="https://www.langchain.com/state-of-agent-engineering">langchain.com</a></li>
+      <li>Revenue estimates: <a href="https://sacra.com/c/modal-labs/">sandboxes</a> · <a href="https://sacra.com/research/100m-year-google-for-ai-agents/">search</a> · <a href="https://sacra.com/c/elevenlabs/">voice</a></li>
+      <li>How little agents pay on their own: <a href="https://www.trmlabs.com/trm-tech-blog/whos-actually-paying-measuring-ai-agent-payments-onchain">trmlabs.com</a> · <a href="https://glenbrook.com/payments_news/the-x402-foundation-activated-a-27-year-old-internet-code-200-million-transactions-later-the-real-volume-is-still-tiny/">glenbrook.com</a></li>
+      <li>No insurance mandate: <a href="https://casrai.org/guides/why-no-state-requires-ai-liability-insurance-yet">casrai.org</a> · <a href="https://www.wiley.law/alert-2026-State-AI-Bills-That-Could-Expand-Liability-Insurance-Risk">wiley.law</a>; contracts: <a href="https://www.armilla.ai/resources/covering-ai-ai-insurance-becomes-a-procurement-requirement">armilla.ai</a> · <a href="https://www.honigman.com/the-matrix/ai-insurance-gap-what-it-means-for-technology-contracts">honigman.com</a> · <a href="https://www.cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2026/02/agentic-ai-and-the-liability-gap-your-contracts-may-not-cover.html">cliffordchance.com</a></li>
+      <li>Who is liable: <a href="https://www.quinnemanuel.com/the-firm/publications/client-alert-when-ai-agents-do-the-transaction-managing-contract-and-payment-risk/">quinnemanuel.com</a> · <a href="https://worldpay.com/insights/articles/agentic-commerce-liability-is-still-being-written">worldpay.com</a> · <a href="https://www.chargeflow.io/blog/ai-agent-chargeback-liability">chargeflow.io</a></li>
+      <li>EU product liability directive: <a href="https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng">eur-lex.europa.eu</a></li>
+      <li>Insurance market and new entrants: <a href="https://www.pymnts.com/artificial-intelligence-2/2026/big-insurance-backs-away-from-ai-risk-and-startups-rush-in/">pymnts.com</a> · <a href="https://www.insurancejournal.com/news/national/2026/11/13/892540.htm">insurancejournal.com</a> · <a href="https://coverager.com/harbor-raises-10-million/">coverager.com</a> · <a href="https://www.swissre.com/risk-knowledge/advancing-societal-benefits-digitalisation/building-a-sustainable-cyber-market-in-the-AI-era.html">swissre.com</a></li>
+      <li>Bonds as precedent: <a href="https://www.dat.com/blog/how-much-will-a-75k-bond-cost-me-and-other-questions-answered">dat.com</a> · <a href="https://www.insurancebusinessmag.com/us/news/construction/surety-insurers-ride-infrastructure-wave-to-record-profitability--am-best-562471.aspx">insurancebusinessmag.com</a></li>
+      <li>Identity and registries: <a href="https://blog.cloudflare.com/signed-agents/">cloudflare.com</a> · <a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html">visa.com</a> · <a href="https://modelcontextprotocol.io/registry/authentication">modelcontextprotocol.io</a>; fake reviewers in an open registry: <a href="https://arxiv.org/abs/2606.26028">arxiv.org</a></li>
+      <li>Certification with insurance: <a href="https://www.aiuc-1.com/">aiuc-1.com</a></li>
+      <li>Records and evidence: <a href="https://www.law.cornell.edu/cfr/text/17/240.17a-4">broker-dealer archiving rule</a> · <a href="https://www.law.cornell.edu/rules/fre/rule_902">self-authenticating records</a> · <a href="https://www.mastercard.com/global/en/news-and-trends/stories/2026/verifiable-intent.html">mastercard.com</a> · <a href="https://datatracker.ietf.org/wg/scitt/documents/">ietf.org</a></li>
+      <li>Human review: <a href="https://leg.colorado.gov/bills/sb26-189">Colorado SB 26-189</a> · <a href="https://www.propublica.org/article/cigna-pxdx-medical-health-insurance-rejection-claims">propublica.org</a> · <a href="https://www.workerinfoexchange.org/post/historic-digital-rights-win-for-wie-and-the-adcu-over-uber-and-ola-at-amsterdam-court-of-appeal">workerinfoexchange.org</a> · <a href="https://commerce.utah.gov/ai/agreements/doctronic/">commerce.utah.gov</a></li>
+    </ul>
+  </section>
+  </div>
