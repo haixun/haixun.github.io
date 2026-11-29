@@ -68,7 +68,16 @@ def frag(name):
     return (HERE / "content" / name).read_text(encoding="utf-8")
 
 
-def shell(title, body, desc, script=""):
+NAV = [("index.html", "Overview"), ("ideas.html", "Startup ideas"), ("investors.html", "What investors fund"),
+       ("what-every-agent-pays-for.html", "What agents pay for"), ("ideas.html#deep", "Deep dives")]
+
+
+def sitenav(here):
+    links = "".join(f'<a href="{h}"{" aria-current=page" if h == here else ""}>{esc(l)}</a>' for h, l in NAV)
+    return f'<nav class="sitenav" aria-label="2027 research"><a class="brand" href="index.html">2027</a>{links}</nav>'
+
+
+def shell(title, body, desc, script="", here=""):
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -83,9 +92,11 @@ def shell(title, body, desc, script=""):
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 <link rel="stylesheet" href="extra.css" />
+<link rel="stylesheet" href="hub.css" />
 </head>
 <body>
 <div class="wrap">
+{sitenav(here)}
 {body}
 <footer>Revised {REVISED}. Market figures are as published by their sources and are labelled where they are modelled, company-reported or could not be traced; private-company revenue and valuations are unaudited. Nothing here is investment advice. <a href="../">haixun.github.io</a></footer>
 </div>
@@ -193,7 +204,7 @@ def build_index():
     <div class="post">
       <div class="who"><span class="name">Y Combinator — Requests for Startups, Winter 2027</span></div>
       <p>Eleven categories, titles as published: <strong>Startups in a World of Abundant Space Access; The $15-an-Hour Expert; Robots Made in America; LLMs That Write Well; Plaid for Government Benefits; Wall Street for the Physical Buildout; Vertical Foundation Models; AI for City Hall; Data Center Supply Chain; AI for the Air-Gapped Economy; Own Your Intelligence.</strong></p>
-      <p>Four map directly onto this list: <a class="maplink" href="#idea-9">Plaid for Government Benefits, AI for City Hall</a> <a class="maplink" href="#idea-14">The $15-an-Hour Expert</a> <a class="maplink" href="#idea-11">Own Your Intelligence, Air-Gapped Economy</a> <a class="maplink" href="#idea-5">Vertical Foundation Models</a>. A request is evidence of investor appetite, not of a market.</p>
+      <p>The fuller picture of investor appetite, and how it lines up with this ranking, is on the <a href="investors.html">investors page</a>. Four requests map directly onto this list: <a class="maplink" href="#idea-9">Plaid for Government Benefits, AI for City Hall</a> <a class="maplink" href="#idea-14">The $15-an-Hour Expert</a> <a class="maplink" href="#idea-11">Own Your Intelligence, Air-Gapped Economy</a> <a class="maplink" href="#idea-5">Vertical Foundation Models</a>. A request is evidence of investor appetite, not of a market.</p>
     </div>
     <div class="debunked">
       <h3>Not true</h3>
@@ -267,21 +278,36 @@ Array.prototype.forEach.call(lb,function(b){b.addEventListener("click",function(
     r.style.display=(f==="all"||r.getAttribute("data-s")===f)?"":"none";});
 });});
 </script>'''
-    return shell("AI app startups to build in 2027", body, "Forty-one AI agent startup ideas for 2027, scored on five criteria after checking the evidence behind them, with three deep dives.", script)
+    return shell("AI app startups to build in 2027", body, "Forty-one AI agent startup ideas for 2027, scored on five criteria after checking the evidence behind them, with thirteen deep dives.", script, "ideas.html")
 
 
 def build_deep(n, f, t):
     it = next(i for i in IDEAS if i["n"] == n)
     body = f'''
   <header class="hero">
-    <div class="dateline"><span><a href="index.html">← AI app startups to build in 2027</a></span><span>Deep dive · ranked {it["rank"]} of {NIDEAS}</span><span>{REVISED}</span></div>
+    <div class="dateline"><span><a href="ideas.html">← The ideas ranking</a></span><span>Deep dive · ranked {it["rank"]} of {NIDEAS}</span><span>{REVISED}</span></div>
     {frag(f)}
 '''
-    return shell(t + " · 2027 deep dive", body, "A founder-diligence deep dive: " + t + ".")
+    return shell(t + " · 2027 deep dive", body, "A founder-diligence deep dive: " + t + ".", "", f if f == "what-every-agent-pays-for.html" else "")
+
+
+def build_investors():
+    return shell("What investors want to fund in 2027", frag("investors.html"),
+                 "What venture investors say they want to fund in 2027, the money behind it, the bar for raising, the exit market and the case for a correction.", "", "investors.html")
+
+
+def build_hub():
+    dd = "".join(
+        f'<li><a href="{f}"><strong>{esc(t)}</strong></a><span>{next(i["rank"] for i in IDEAS if i["n"] == n)} of {NIDEAS} · {sum(next(i["scores"] for i in IDEAS if i["n"] == n))} points</span></li>'
+        for n, (f, t, v) in sorted(DEEP_BY.items(), key=lambda kv: next(i["rank"] for i in IDEAS if i["n"] == kv[0])))
+    top = "".join(f'<li><a href="ideas.html#idea-{it["n"]}">{esc(it["title"])}</a><span>{sum(it["scores"])}</span></li>' for it in ranked[:6])
+    body = frag("hub.html").replace("{{DEEP}}", dd).replace("{{TOP}}", top).replace("{{NIDEAS}}", str(NIDEAS)).replace("{{NDEEP}}", str(len(DEEP_BY))).replace("{{REVISED}}", REVISED)
+    return shell("2027: what to build, what gets funded, what agents pay for", body,
+                 "Research for 2027: forty-one AI agent startup ideas scored and tested, what investors want to fund, and what every agent will pay for.", "", "index.html")
 
 
 def main():
-    out = {"index.html": build_index()}
+    out = {"index.html": build_hub(), "ideas.html": build_index(), "investors.html": build_investors()}
     for n, (f, t, v) in DEEP_BY.items():
         out[f] = build_deep(n, f, t)
     for name, text in out.items():
