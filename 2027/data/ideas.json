@@ -128,11 +128,11 @@
   "scores": [
    3,
    4,
-   3,
-   3,
-   3
+   2,
+   1,
+   2
   ],
-  "why": "Real buyer and a proven comparable, but no single 2027 date, and the regulatory text is public, so the moat has to come from the customer's own documents. Not examined closely; read the score as a ceiling.",
+  "why": "Lost four points in its deep dive. The premise was that nobody maps a rule change onto a firm's own policies outside Norm AI; at least six vendors now claim that mapping, three were acquired in 2026, and governance platforms bundle it. Only drafting the fix is thinly served.",
   "orig": 3
  },
  {
@@ -441,13 +441,13 @@
    ]
   ],
   "scores": [
-   2,
+   1,
    4,
    3,
-   4,
-   4
+   2,
+   2
   ],
-  "why": "Fragmented, lightly penetrated and unlikely to be bundled by a lab, but small budgets per firm and no deadline. Not examined closely: every idea that was lost points, so read this score as a ceiling.",
+  "why": "Ranked second before anyone looked, and lost five points when someone did. Jobsite safety was bought by the construction software leader for about $845M; every field-service system ships its own phone agent, one at $99 a month; estimating is contested, with room only in single trades.",
   "orig": 10
  },
  {
