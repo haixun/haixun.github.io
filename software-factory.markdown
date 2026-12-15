@@ -3,8 +3,6 @@ layout: default
 title: From a Thousand Faster Typists to a Software Factory
 ---
 
-# From a Thousand Faster Typists to a Software Factory
-
 Giving every engineer an agent is not AI-era engineering. It is old engineering with a faster typist.
 
 Look at how software gets built at most companies today. There are two ways. The first is the way it has been built for twenty years: a ticket, a branch, a pull request, a colleague who reads it, a merge. The second is the same thing, except each engineer now has an agent, so the pull requests are bigger and arrive faster.
