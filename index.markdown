@@ -52,6 +52,7 @@ and documents and data-driven semantic networks.
 * **IBM High-Value Application Award**, 2008 (given to top patents filed that year)
 
 ### Blogs
+* [From a Thousand Faster Typists to a Software Factory](software-factory.html)
 * [What's Inside Jev](https://haixun.substack.com/p/whats-inside-jev)
 * [One Billion Lobsters and a File Called SOUL.md](https://medium.com/@haixun/one-billion-lobsters-and-a-file-called-soul-md-438d757fe833)
 * [Supercharging ML/AI Foundations at Instacart](https://medium.com/p/d48214a2b511)
